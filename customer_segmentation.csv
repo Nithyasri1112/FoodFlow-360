@@ -1,0 +1,4001 @@
+user_id,total_orders,total_spent,customer_category
+3631,9,599.57,6-10 Orders
+3784,16,696.54,Above 10 Orders
+566,8,394.43,6-10 Orders
+1846,12,614.14,Above 10 Orders
+1485,11,836.79,Above 10 Orders
+513,11,926.04,Above 10 Orders
+3360,13,718.02,Above 10 Orders
+3994,6,296.64,6-10 Orders
+1679,11,371.2,Above 10 Orders
+693,14,944.6,Above 10 Orders
+2078,16,1122.11,Above 10 Orders
+3256,8,446.84,6-10 Orders
+1885,15,626.82,Above 10 Orders
+3217,13,620.68,Above 10 Orders
+3656,10,795.08,6-10 Orders
+26,14,772.93,Above 10 Orders
+439,13,678.64,Above 10 Orders
+323,10,526.47,6-10 Orders
+138,11,641.18,Above 10 Orders
+2493,10,680.88,6-10 Orders
+3691,11,615.31,Above 10 Orders
+2133,10,505.32,6-10 Orders
+1723,13,849.94,Above 10 Orders
+2228,12,806.65,Above 10 Orders
+1249,7,702.23,6-10 Orders
+536,10,539.46,6-10 Orders
+3438,8,364.4,6-10 Orders
+2281,13,792.46,Above 10 Orders
+93,13,661.05,Above 10 Orders
+2689,10,526.55,6-10 Orders
+849,11,602.04,Above 10 Orders
+3110,7,600.45,6-10 Orders
+2046,13,990.55,Above 10 Orders
+2430,12,554.23,Above 10 Orders
+90,7,207.59,6-10 Orders
+398,11,905.87,Above 10 Orders
+22,8,389.5,6-10 Orders
+325,8,377.15,6-10 Orders
+1525,8,410.79,6-10 Orders
+212,14,797.78,Above 10 Orders
+1368,8,321.61,6-10 Orders
+3771,10,507.23,6-10 Orders
+328,13,871.21,Above 10 Orders
+3272,8,394.87,6-10 Orders
+1260,15,1141.68,Above 10 Orders
+1750,13,946.01,Above 10 Orders
+1415,9,754.89,6-10 Orders
+2826,12,766.32,Above 10 Orders
+1384,8,522.75,6-10 Orders
+1232,6,449.62,6-10 Orders
+3575,8,433.36,6-10 Orders
+986,12,765.85,Above 10 Orders
+3012,12,654.62,Above 10 Orders
+876,13,805.7,Above 10 Orders
+3527,8,319.5,6-10 Orders
+3362,7,249.42,6-10 Orders
+123,9,642.05,6-10 Orders
+2442,7,301.25,6-10 Orders
+3258,15,732.1,Above 10 Orders
+559,9,540.01,6-10 Orders
+2149,7,328.5,6-10 Orders
+3867,11,453.4,Above 10 Orders
+214,19,1003.02,Above 10 Orders
+1806,9,527.09,6-10 Orders
+3581,8,325.38,6-10 Orders
+3357,16,891.16,Above 10 Orders
+2782,14,829.12,Above 10 Orders
+3124,9,508.8,6-10 Orders
+2042,17,1116.57,Above 10 Orders
+1186,15,760.18,Above 10 Orders
+772,8,438.93,6-10 Orders
+3981,11,695.3,Above 10 Orders
+2113,14,669.61,Above 10 Orders
+3668,10,811.34,6-10 Orders
+1944,12,642.78,Above 10 Orders
+1245,8,706.2,6-10 Orders
+1251,10,600.12,6-10 Orders
+2437,9,718.12,6-10 Orders
+2682,11,712.11,Above 10 Orders
+86,10,554.4,6-10 Orders
+748,9,403.38,6-10 Orders
+3526,11,585.11,Above 10 Orders
+1939,14,704.94,Above 10 Orders
+1269,9,432.33,6-10 Orders
+3460,10,618.5,6-10 Orders
+7,7,494.47,6-10 Orders
+478,13,1090.7,Above 10 Orders
+1761,13,927.9,Above 10 Orders
+1126,11,711.84,Above 10 Orders
+3210,11,608.93,Above 10 Orders
+1889,11,559.42,Above 10 Orders
+2586,12,482.4,Above 10 Orders
+3894,8,524.7,6-10 Orders
+829,14,836.41,Above 10 Orders
+2423,9,421.94,6-10 Orders
+3745,6,475.99,6-10 Orders
+3694,11,767.84,Above 10 Orders
+2352,13,687.01,Above 10 Orders
+2744,5,130.08,2-5 Orders
+1348,12,545.2,Above 10 Orders
+268,11,690.71,Above 10 Orders
+414,12,628.47,Above 10 Orders
+3265,10,559.44,6-10 Orders
+2433,4,197.46,2-5 Orders
+3793,8,192.89,6-10 Orders
+1913,13,773.97,Above 10 Orders
+2036,10,574.03,6-10 Orders
+2047,9,619.79,6-10 Orders
+3680,6,461.6,6-10 Orders
+1635,8,312.77,6-10 Orders
+2546,11,710.1,Above 10 Orders
+671,18,692.98,Above 10 Orders
+1724,8,222.33,6-10 Orders
+1900,8,442.04,6-10 Orders
+1295,10,592.89,6-10 Orders
+3736,14,921.47,Above 10 Orders
+552,8,545.03,6-10 Orders
+1332,12,826.5,Above 10 Orders
+2084,15,689.78,Above 10 Orders
+2405,12,656.18,Above 10 Orders
+3698,10,481.9,6-10 Orders
+1694,15,757.96,Above 10 Orders
+3062,9,729.41,6-10 Orders
+2792,11,784.91,Above 10 Orders
+2218,10,595.48,6-10 Orders
+444,16,818.25,Above 10 Orders
+2827,21,1265.59,Above 10 Orders
+279,9,563.74,6-10 Orders
+225,12,951.2,Above 10 Orders
+2569,9,484.87,6-10 Orders
+2676,15,994.04,Above 10 Orders
+3209,12,734.63,Above 10 Orders
+3099,5,329.75,2-5 Orders
+2258,11,599.94,Above 10 Orders
+1850,13,835.59,Above 10 Orders
+108,9,386.8,6-10 Orders
+1066,14,957.83,Above 10 Orders
+1767,10,709.01,6-10 Orders
+3692,8,517.62,6-10 Orders
+2566,7,481.12,6-10 Orders
+2907,11,600.54,Above 10 Orders
+3711,11,477.76,Above 10 Orders
+1035,8,588.86,6-10 Orders
+2736,9,356.06,6-10 Orders
+1812,5,274.18,2-5 Orders
+461,5,318.98,2-5 Orders
+164,15,1038.16,Above 10 Orders
+1409,10,729.97,6-10 Orders
+557,11,766.61,Above 10 Orders
+1722,17,949.16,Above 10 Orders
+3763,12,635.7,Above 10 Orders
+2337,20,935.33,Above 10 Orders
+850,10,397.0,6-10 Orders
+1898,8,584.99,6-10 Orders
+1970,12,467.23,Above 10 Orders
+1203,9,621.75,6-10 Orders
+3972,12,737.75,Above 10 Orders
+324,13,699.53,Above 10 Orders
+1462,10,300.55,6-10 Orders
+619,8,566.11,6-10 Orders
+2235,21,1163.59,Above 10 Orders
+2596,14,772.78,Above 10 Orders
+2528,9,722.19,6-10 Orders
+3380,15,596.3,Above 10 Orders
+297,7,427.68,6-10 Orders
+2860,13,771.31,Above 10 Orders
+3647,6,518.02,6-10 Orders
+2789,12,660.69,Above 10 Orders
+2651,17,954.39,Above 10 Orders
+992,12,461.82,Above 10 Orders
+2274,7,410.07,6-10 Orders
+2960,10,777.95,6-10 Orders
+2510,9,477.03,6-10 Orders
+1206,12,745.42,Above 10 Orders
+3475,14,707.62,Above 10 Orders
+2975,11,512.67,Above 10 Orders
+652,7,423.49,6-10 Orders
+2492,11,744.88,Above 10 Orders
+1778,9,404.72,6-10 Orders
+1391,6,318.84,6-10 Orders
+3449,12,803.3,Above 10 Orders
+1461,12,726.99,Above 10 Orders
+3432,14,765.4,Above 10 Orders
+2349,8,529.14,6-10 Orders
+3090,13,720.14,Above 10 Orders
+14,15,749.62,Above 10 Orders
+2795,14,748.16,Above 10 Orders
+3588,13,803.18,Above 10 Orders
+247,16,954.52,Above 10 Orders
+1183,9,702.36,6-10 Orders
+2444,12,772.19,Above 10 Orders
+3703,10,786.26,6-10 Orders
+3840,8,371.82,6-10 Orders
+1130,15,852.83,Above 10 Orders
+2664,10,664.73,6-10 Orders
+761,7,403.59,6-10 Orders
+2878,8,284.71,6-10 Orders
+719,11,482.12,Above 10 Orders
+3634,7,575.76,6-10 Orders
+1241,10,682.24,6-10 Orders
+3965,15,580.52,Above 10 Orders
+65,11,526.46,Above 10 Orders
+3092,11,617.47,Above 10 Orders
+3561,10,860.85,6-10 Orders
+1172,8,622.64,6-10 Orders
+2148,7,394.18,6-10 Orders
+2426,9,542.6,6-10 Orders
+1321,9,568.67,6-10 Orders
+2486,10,611.46,6-10 Orders
+1878,8,590.87,6-10 Orders
+128,12,658.91,Above 10 Orders
+2813,8,437.33,6-10 Orders
+1978,8,275.61,6-10 Orders
+422,17,964.15,Above 10 Orders
+39,13,457.54,Above 10 Orders
+788,12,817.9,Above 10 Orders
+2735,17,1095.78,Above 10 Orders
+1908,10,654.38,6-10 Orders
+3710,17,1224.97,Above 10 Orders
+2801,13,861.24,Above 10 Orders
+2931,8,511.28,6-10 Orders
+2132,15,968.62,Above 10 Orders
+1135,5,402.18,2-5 Orders
+2650,10,540.34,6-10 Orders
+2834,10,624.15,6-10 Orders
+2460,7,453.97,6-10 Orders
+211,9,522.81,6-10 Orders
+3814,13,671.14,Above 10 Orders
+3126,13,687.19,Above 10 Orders
+956,9,700.86,6-10 Orders
+815,11,535.92,Above 10 Orders
+2565,7,418.06,6-10 Orders
+1744,12,668.21,Above 10 Orders
+2123,10,727.31,6-10 Orders
+580,11,860.61,Above 10 Orders
+1671,5,275.35,2-5 Orders
+2365,10,777.14,6-10 Orders
+2922,11,600.8,Above 10 Orders
+1193,10,593.46,6-10 Orders
+459,6,312.28,6-10 Orders
+702,7,448.12,6-10 Orders
+147,13,589.46,Above 10 Orders
+1871,10,557.95,6-10 Orders
+1597,19,923.55,Above 10 Orders
+2139,13,990.82,Above 10 Orders
+3737,7,352.23,6-10 Orders
+3223,11,808.44,Above 10 Orders
+2461,14,972.67,Above 10 Orders
+3544,13,748.72,Above 10 Orders
+3076,9,525.67,6-10 Orders
+3560,16,661.94,Above 10 Orders
+685,11,584.1,Above 10 Orders
+3172,10,506.71,6-10 Orders
+3467,9,609.12,6-10 Orders
+1059,11,618.08,Above 10 Orders
+851,16,636.12,Above 10 Orders
+1137,9,387.6,6-10 Orders
+696,12,659.38,Above 10 Orders
+1237,13,494.18,Above 10 Orders
+1320,9,461.26,6-10 Orders
+3115,10,492.84,6-10 Orders
+1303,14,628.22,Above 10 Orders
+115,15,926.11,Above 10 Orders
+698,12,698.4,Above 10 Orders
+1686,18,1077.78,Above 10 Orders
+417,18,968.1,Above 10 Orders
+321,7,322.28,6-10 Orders
+1829,11,635.78,Above 10 Orders
+3463,10,687.68,6-10 Orders
+857,13,774.25,Above 10 Orders
+2687,10,492.12,6-10 Orders
+3330,6,375.81,6-10 Orders
+2308,11,719.41,Above 10 Orders
+1857,6,450.81,6-10 Orders
+1273,15,908.81,Above 10 Orders
+348,16,947.97,Above 10 Orders
+623,7,416.74,6-10 Orders
+3524,9,386.96,6-10 Orders
+1175,10,662.43,6-10 Orders
+1344,19,975.33,Above 10 Orders
+2517,7,285.43,6-10 Orders
+1405,9,379.5,6-10 Orders
+2376,7,370.29,6-10 Orders
+510,12,570.77,Above 10 Orders
+1974,11,585.19,Above 10 Orders
+1225,11,613.42,Above 10 Orders
+66,13,773.06,Above 10 Orders
+3441,14,694.58,Above 10 Orders
+1430,9,355.07,6-10 Orders
+2888,14,764.74,Above 10 Orders
+2468,12,504.76,Above 10 Orders
+3862,8,610.35,6-10 Orders
+3930,11,897.5,Above 10 Orders
+824,10,456.09,6-10 Orders
+806,11,738.4,Above 10 Orders
+2993,13,732.12,Above 10 Orders
+1830,11,636.26,Above 10 Orders
+1078,12,612.27,Above 10 Orders
+1185,8,531.62,6-10 Orders
+1664,12,810.17,Above 10 Orders
+757,6,230.52,6-10 Orders
+3576,17,957.49,Above 10 Orders
+3493,8,367.68,6-10 Orders
+3846,11,755.8,Above 10 Orders
+3002,13,495.31,Above 10 Orders
+3397,6,357.73,6-10 Orders
+1474,12,730.75,Above 10 Orders
+2150,13,632.0,Above 10 Orders
+3329,11,441.69,Above 10 Orders
+304,12,785.67,Above 10 Orders
+1611,14,918.31,Above 10 Orders
+269,13,584.94,Above 10 Orders
+2614,10,631.84,6-10 Orders
+3997,12,698.68,Above 10 Orders
+3322,7,418.75,6-10 Orders
+2911,12,463.51,Above 10 Orders
+1296,10,503.57,6-10 Orders
+273,12,890.17,Above 10 Orders
+2198,15,911.95,Above 10 Orders
+915,12,992.01,Above 10 Orders
+3523,11,411.66,Above 10 Orders
+3046,10,755.86,6-10 Orders
+3953,12,858.91,Above 10 Orders
+3988,13,623.99,Above 10 Orders
+3808,11,473.71,Above 10 Orders
+3280,9,490.24,6-10 Orders
+12,12,659.76,Above 10 Orders
+3077,15,1123.41,Above 10 Orders
+1083,7,582.05,6-10 Orders
+2005,13,493.01,Above 10 Orders
+792,9,850.62,6-10 Orders
+3023,7,450.64,6-10 Orders
+2891,6,483.49,6-10 Orders
+3351,8,702.73,6-10 Orders
+2044,10,765.09,6-10 Orders
+3199,11,529.39,Above 10 Orders
+2786,13,705.98,Above 10 Orders
+2831,15,867.49,Above 10 Orders
+2034,11,621.52,Above 10 Orders
+1343,8,350.09,6-10 Orders
+3940,17,677.88,Above 10 Orders
+1156,11,677.16,Above 10 Orders
+232,7,412.12,6-10 Orders
+3450,17,1062.52,Above 10 Orders
+1498,9,463.55,6-10 Orders
+475,11,303.7,Above 10 Orders
+1906,16,987.08,Above 10 Orders
+2027,13,697.79,Above 10 Orders
+404,13,656.01,Above 10 Orders
+1010,7,382.47,6-10 Orders
+1968,12,509.73,Above 10 Orders
+3137,11,716.91,Above 10 Orders
+2965,13,786.98,Above 10 Orders
+1814,13,633.33,Above 10 Orders
+3269,7,463.51,6-10 Orders
+1815,8,452.49,6-10 Orders
+2772,9,318.75,6-10 Orders
+125,4,344.39,2-5 Orders
+3816,11,470.45,Above 10 Orders
+1994,10,449.46,6-10 Orders
+1730,13,619.4,Above 10 Orders
+489,9,756.76,6-10 Orders
+3802,20,1347.09,Above 10 Orders
+185,10,550.29,6-10 Orders
+914,9,296.57,6-10 Orders
+2118,12,810.3,Above 10 Orders
+565,13,599.67,Above 10 Orders
+1396,11,717.33,Above 10 Orders
+2,15,838.19,Above 10 Orders
+3924,9,432.16,6-10 Orders
+3970,12,679.14,Above 10 Orders
+767,9,634.8,6-10 Orders
+1616,4,281.95,2-5 Orders
+3832,13,666.55,Above 10 Orders
+1407,15,993.0,Above 10 Orders
+1340,10,802.8,6-10 Orders
+2070,11,766.63,Above 10 Orders
+975,12,415.86,Above 10 Orders
+2941,21,1101.76,Above 10 Orders
+3436,10,487.13,6-10 Orders
+889,11,601.34,Above 10 Orders
+1425,14,665.3,Above 10 Orders
+3991,10,433.38,6-10 Orders
+3512,10,872.05,6-10 Orders
+2811,16,1406.69,Above 10 Orders
+433,11,822.57,Above 10 Orders
+76,15,1098.24,Above 10 Orders
+1569,17,769.33,Above 10 Orders
+1337,15,483.18,Above 10 Orders
+925,17,938.6,Above 10 Orders
+711,15,894.46,Above 10 Orders
+1117,8,521.73,6-10 Orders
+608,14,849.56,Above 10 Orders
+3435,14,839.04,Above 10 Orders
+1382,4,264.75,2-5 Orders
+2765,8,493.68,6-10 Orders
+700,17,832.9,Above 10 Orders
+3726,12,610.43,Above 10 Orders
+842,6,358.24,6-10 Orders
+2618,12,785.22,Above 10 Orders
+2135,12,531.83,Above 10 Orders
+2091,12,707.53,Above 10 Orders
+1888,12,569.91,Above 10 Orders
+3014,15,851.49,Above 10 Orders
+3830,15,943.08,Above 10 Orders
+874,16,1075.89,Above 10 Orders
+1554,13,575.1,Above 10 Orders
+200,11,542.74,Above 10 Orders
+643,9,610.27,6-10 Orders
+1286,10,372.02,6-10 Orders
+3510,4,204.39,2-5 Orders
+1030,13,627.46,Above 10 Orders
+930,15,1001.59,Above 10 Orders
+3790,9,639.02,6-10 Orders
+3279,8,377.51,6-10 Orders
+927,7,477.89,6-10 Orders
+812,11,626.55,Above 10 Orders
+1046,10,421.25,6-10 Orders
+466,6,178.72,6-10 Orders
+3645,16,979.64,Above 10 Orders
+3202,9,503.18,6-10 Orders
+1930,17,650.37,Above 10 Orders
+2088,14,709.62,Above 10 Orders
+1157,9,517.93,6-10 Orders
+716,12,727.07,Above 10 Orders
+653,11,752.81,Above 10 Orders
+2714,11,558.27,Above 10 Orders
+1427,13,810.53,Above 10 Orders
+1272,12,507.55,Above 10 Orders
+604,9,447.84,6-10 Orders
+1401,7,509.55,6-10 Orders
+3755,9,543.33,6-10 Orders
+1432,9,548.22,6-10 Orders
+2980,14,758.87,Above 10 Orders
+3437,7,450.05,6-10 Orders
+1450,13,579.63,Above 10 Orders
+3687,7,350.86,6-10 Orders
+3333,15,982.35,Above 10 Orders
+1641,14,725.99,Above 10 Orders
+1698,12,660.23,Above 10 Orders
+3165,15,975.49,Above 10 Orders
+1506,12,821.4,Above 10 Orders
+593,11,468.18,Above 10 Orders
+198,11,707.27,Above 10 Orders
+338,13,878.23,Above 10 Orders
+974,6,291.0,6-10 Orders
+1305,14,922.42,Above 10 Orders
+2863,12,430.95,Above 10 Orders
+3955,11,743.46,Above 10 Orders
+3871,12,605.03,Above 10 Orders
+3683,14,609.22,Above 10 Orders
+3715,11,769.0,Above 10 Orders
+1818,13,528.72,Above 10 Orders
+1742,12,861.2,Above 10 Orders
+251,9,499.44,6-10 Orders
+360,9,728.68,6-10 Orders
+1106,14,979.03,Above 10 Orders
+2954,12,915.07,Above 10 Orders
+589,7,392.89,6-10 Orders
+1458,14,525.77,Above 10 Orders
+71,9,501.03,6-10 Orders
+1033,10,506.47,6-10 Orders
+2328,12,801.45,Above 10 Orders
+844,11,628.06,Above 10 Orders
+306,10,457.98,6-10 Orders
+2452,16,868.07,Above 10 Orders
+1244,9,350.26,6-10 Orders
+2523,8,440.15,6-10 Orders
+672,7,390.09,6-10 Orders
+1604,11,714.16,Above 10 Orders
+485,13,526.29,Above 10 Orders
+3874,5,116.05,2-5 Orders
+1855,12,913.03,Above 10 Orders
+687,16,942.23,Above 10 Orders
+196,10,382.56,6-10 Orders
+2361,17,996.29,Above 10 Orders
+1615,8,411.54,6-10 Orders
+1246,14,1139.46,Above 10 Orders
+2410,12,621.98,Above 10 Orders
+1654,10,466.69,6-10 Orders
+664,10,638.36,6-10 Orders
+2354,14,753.15,Above 10 Orders
+3897,7,390.11,6-10 Orders
+394,10,558.98,6-10 Orders
+1212,16,1122.19,Above 10 Orders
+576,6,269.63,6-10 Orders
+1547,12,791.97,Above 10 Orders
+3600,7,305.93,6-10 Orders
+2106,8,422.29,6-10 Orders
+2839,10,573.26,6-10 Orders
+1660,14,880.26,Above 10 Orders
+950,8,410.62,6-10 Orders
+1567,9,541.17,6-10 Orders
+2077,8,459.73,6-10 Orders
+426,10,591.59,6-10 Orders
+3495,8,506.06,6-10 Orders
+3100,17,831.58,Above 10 Orders
+1363,13,645.3,Above 10 Orders
+612,9,456.91,6-10 Orders
+3321,11,709.94,Above 10 Orders
+2629,8,482.91,6-10 Orders
+2966,13,887.92,Above 10 Orders
+3063,15,754.48,Above 10 Orders
+2951,12,583.56,Above 10 Orders
+3215,10,571.41,6-10 Orders
+3549,11,452.44,Above 10 Orders
+2684,11,709.38,Above 10 Orders
+900,13,626.06,Above 10 Orders
+818,6,262.95,6-10 Orders
+3169,14,806.34,Above 10 Orders
+1626,8,397.38,6-10 Orders
+2049,13,867.74,Above 10 Orders
+1904,8,330.47,6-10 Orders
+828,16,1367.43,Above 10 Orders
+636,9,545.03,6-10 Orders
+776,10,483.37,6-10 Orders
+1304,12,636.61,Above 10 Orders
+378,16,877.74,Above 10 Orders
+3315,10,559.34,6-10 Orders
+1451,11,439.68,Above 10 Orders
+655,15,774.81,Above 10 Orders
+981,14,780.63,Above 10 Orders
+1274,9,467.72,6-10 Orders
+834,11,740.16,Above 10 Orders
+2025,13,642.81,Above 10 Orders
+1412,15,830.35,Above 10 Orders
+2723,8,588.18,6-10 Orders
+3434,17,1050.76,Above 10 Orders
+186,8,353.45,6-10 Orders
+706,13,689.16,Above 10 Orders
+3608,16,1039.28,Above 10 Orders
+2220,6,322.55,6-10 Orders
+3031,8,305.1,6-10 Orders
+1990,10,640.46,6-10 Orders
+373,6,485.46,6-10 Orders
+3758,11,605.41,Above 10 Orders
+2073,7,597.59,6-10 Orders
+3396,10,336.65,6-10 Orders
+2391,9,433.53,6-10 Orders
+2159,10,442.46,6-10 Orders
+3538,12,769.33,Above 10 Orders
+3302,11,836.06,Above 10 Orders
+3696,11,635.12,Above 10 Orders
+137,13,730.27,Above 10 Orders
+261,12,658.72,Above 10 Orders
+2591,17,869.59,Above 10 Orders
+813,11,503.82,Above 10 Orders
+2082,12,744.25,Above 10 Orders
+1197,6,464.93,6-10 Orders
+3869,12,663.9,Above 10 Orders
+2819,6,465.08,6-10 Orders
+725,8,608.55,6-10 Orders
+134,10,641.4,6-10 Orders
+3383,13,731.61,Above 10 Orders
+1481,11,505.18,Above 10 Orders
+140,8,429.69,6-10 Orders
+1748,11,714.42,Above 10 Orders
+3082,11,478.65,Above 10 Orders
+3856,7,434.7,6-10 Orders
+2263,11,666.47,Above 10 Orders
+581,9,714.91,6-10 Orders
+3714,20,1097.48,Above 10 Orders
+1593,9,735.71,6-10 Orders
+2956,11,559.35,Above 10 Orders
+1342,10,521.62,6-10 Orders
+3968,13,847.34,Above 10 Orders
+3842,11,874.76,Above 10 Orders
+1457,13,922.69,Above 10 Orders
+2224,6,188.22,6-10 Orders
+2950,9,401.75,6-10 Orders
+3602,11,559.15,Above 10 Orders
+631,7,428.18,6-10 Orders
+3951,13,884.01,Above 10 Orders
+615,9,457.81,6-10 Orders
+384,10,858.21,6-10 Orders
+57,10,676.75,6-10 Orders
+2759,13,802.78,Above 10 Orders
+3798,12,682.24,Above 10 Orders
+160,13,1127.96,Above 10 Orders
+613,10,715.84,6-10 Orders
+2879,11,669.69,Above 10 Orders
+3928,13,796.64,Above 10 Orders
+1153,12,923.73,Above 10 Orders
+59,10,646.27,6-10 Orders
+1676,9,569.69,6-10 Orders
+458,10,416.0,6-10 Orders
+2991,14,683.11,Above 10 Orders
+3792,8,783.53,6-10 Orders
+3377,10,508.26,6-10 Orders
+973,16,1177.0,Above 10 Orders
+1341,8,385.57,6-10 Orders
+935,9,443.99,6-10 Orders
+3284,15,780.51,Above 10 Orders
+1339,6,617.09,6-10 Orders
+2443,11,431.76,Above 10 Orders
+845,10,678.9,6-10 Orders
+969,10,698.55,6-10 Orders
+544,9,846.09,6-10 Orders
+2755,10,620.08,6-10 Orders
+1516,11,604.04,Above 10 Orders
+3883,10,632.11,6-10 Orders
+2737,9,595.05,6-10 Orders
+2453,12,623.98,Above 10 Orders
+3319,9,480.03,6-10 Orders
+3767,12,587.42,Above 10 Orders
+1242,10,553.47,6-10 Orders
+3919,12,760.97,Above 10 Orders
+2861,11,686.82,Above 10 Orders
+3704,10,625.78,6-10 Orders
+886,10,546.67,6-10 Orders
+965,14,770.36,Above 10 Orders
+2711,3,208.59,2-5 Orders
+154,13,709.84,Above 10 Orders
+2183,15,1060.89,Above 10 Orders
+1816,11,739.3,Above 10 Orders
+401,7,325.49,6-10 Orders
+2359,10,689.69,6-10 Orders
+797,9,338.66,6-10 Orders
+412,8,460.03,6-10 Orders
+658,11,796.99,Above 10 Orders
+3517,9,601.73,6-10 Orders
+2401,11,720.57,Above 10 Orders
+2219,13,788.41,Above 10 Orders
+3823,13,702.36,Above 10 Orders
+3288,16,1360.49,Above 10 Orders
+2791,9,655.59,6-10 Orders
+3018,12,653.7,Above 10 Orders
+2794,12,693.91,Above 10 Orders
+2017,12,512.23,Above 10 Orders
+3499,11,882.25,Above 10 Orders
+3306,7,423.9,6-10 Orders
+584,8,746.6,6-10 Orders
+1981,8,590.15,6-10 Orders
+2633,11,616.09,Above 10 Orders
+3579,8,323.73,6-10 Orders
+362,15,935.26,Above 10 Orders
+2631,11,603.87,Above 10 Orders
+2273,9,660.82,6-10 Orders
+1839,8,515.11,6-10 Orders
+1233,15,922.4,Above 10 Orders
+1735,9,764.74,6-10 Orders
+3640,3,211.41,2-5 Orders
+487,6,261.79,6-10 Orders
+766,8,587.99,6-10 Orders
+2131,16,798.86,Above 10 Orders
+967,15,1012.12,Above 10 Orders
+199,7,378.09,6-10 Orders
+3479,14,649.07,Above 10 Orders
+1280,17,926.43,Above 10 Orders
+3636,15,1018.55,Above 10 Orders
+1612,12,541.69,Above 10 Orders
+2903,4,242.82,2-5 Orders
+3462,13,1150.79,Above 10 Orders
+2761,9,487.9,6-10 Orders
+3311,12,640.91,Above 10 Orders
+1490,10,350.54,6-10 Orders
+534,12,721.85,Above 10 Orders
+2742,5,174.82,2-5 Orders
+2678,12,713.74,Above 10 Orders
+2638,15,1212.25,Above 10 Orders
+346,6,318.92,6-10 Orders
+341,12,539.59,Above 10 Orders
+3673,9,494.39,6-10 Orders
+1821,13,763.9,Above 10 Orders
+419,13,594.91,Above 10 Orders
+2434,12,814.34,Above 10 Orders
+3520,10,709.77,6-10 Orders
+3151,12,659.61,Above 10 Orders
+804,6,398.21,6-10 Orders
+3038,7,676.57,6-10 Orders
+1574,7,369.14,6-10 Orders
+2251,15,802.99,Above 10 Orders
+911,13,704.6,Above 10 Orders
+2227,8,523.96,6-10 Orders
+282,8,482.1,6-10 Orders
+2339,10,588.56,6-10 Orders
+366,9,625.17,6-10 Orders
+2072,15,1173.33,Above 10 Orders
+2673,18,996.13,Above 10 Orders
+3556,14,938.34,Above 10 Orders
+688,10,469.55,6-10 Orders
+2350,10,582.72,6-10 Orders
+468,12,938.32,Above 10 Orders
+2125,13,625.36,Above 10 Orders
+1758,7,608.72,6-10 Orders
+2962,10,667.87,6-10 Orders
+53,16,901.56,Above 10 Orders
+3998,5,321.89,2-5 Orders
+1786,9,371.49,6-10 Orders
+3190,8,521.71,6-10 Orders
+641,13,862.75,Above 10 Orders
+1429,10,515.81,6-10 Orders
+477,12,603.22,Above 10 Orders
+1192,9,619.44,6-10 Orders
+322,13,735.88,Above 10 Orders
+807,11,663.91,Above 10 Orders
+995,5,303.25,2-5 Orders
+1956,8,449.87,6-10 Orders
+2245,11,690.05,Above 10 Orders
+291,4,177.5,2-5 Orders
+1576,12,584.6,Above 10 Orders
+2403,19,1407.93,Above 10 Orders
+882,13,531.97,Above 10 Orders
+3643,8,475.49,6-10 Orders
+826,12,980.0,Above 10 Orders
+1797,16,998.9,Above 10 Orders
+2895,9,470.82,6-10 Orders
+853,22,1740.66,Above 10 Orders
+1111,12,582.73,Above 10 Orders
+2229,10,488.09,6-10 Orders
+1979,12,666.83,Above 10 Orders
+1755,16,985.36,Above 10 Orders
+3042,8,286.53,6-10 Orders
+357,8,428.97,6-10 Orders
+498,7,382.2,6-10 Orders
+2657,5,229.94,2-5 Orders
+3048,17,694.62,Above 10 Orders
+994,10,577.23,6-10 Orders
+966,10,504.61,6-10 Orders
+523,8,348.01,6-10 Orders
+3069,11,535.52,Above 10 Orders
+2390,9,593.67,6-10 Orders
+1144,8,505.71,6-10 Orders
+2537,9,480.7,6-10 Orders
+3459,8,504.27,6-10 Orders
+2054,9,611.6,6-10 Orders
+2784,11,849.34,Above 10 Orders
+1631,5,360.47,2-5 Orders
+2584,15,1207.67,Above 10 Orders
+1638,11,552.68,Above 10 Orders
+729,9,469.53,6-10 Orders
+2964,7,416.87,6-10 Orders
+3461,9,456.62,6-10 Orders
+242,12,493.61,Above 10 Orders
+452,9,608.35,6-10 Orders
+3185,14,806.02,Above 10 Orders
+2172,11,565.07,Above 10 Orders
+3695,10,688.39,6-10 Orders
+938,6,459.7,6-10 Orders
+281,12,649.67,Above 10 Orders
+2414,8,449.19,6-10 Orders
+2498,9,514.94,6-10 Orders
+1852,7,439.99,6-10 Orders
+2035,13,814.69,Above 10 Orders
+877,14,1140.75,Above 10 Orders
+3419,9,300.11,6-10 Orders
+3488,11,554.55,Above 10 Orders
+3764,5,246.96,2-5 Orders
+1096,8,440.04,6-10 Orders
+2912,9,667.96,6-10 Orders
+1159,12,434.1,Above 10 Orders
+1854,9,560.92,6-10 Orders
+2917,14,1153.21,Above 10 Orders
+1849,18,1261.19,Above 10 Orders
+2182,15,984.81,Above 10 Orders
+1261,6,543.74,6-10 Orders
+2578,7,521.09,6-10 Orders
+533,17,816.33,Above 10 Orders
+3885,10,780.19,6-10 Orders
+1428,14,663.39,Above 10 Orders
+24,13,872.83,Above 10 Orders
+481,15,1027.13,Above 10 Orders
+1271,7,285.77,6-10 Orders
+395,12,704.32,Above 10 Orders
+3917,12,636.94,Above 10 Orders
+3633,12,1021.67,Above 10 Orders
+1544,13,556.13,Above 10 Orders
+3385,16,913.07,Above 10 Orders
+3865,12,482.28,Above 10 Orders
+758,13,745.29,Above 10 Orders
+83,11,406.61,Above 10 Orders
+440,12,834.06,Above 10 Orders
+903,10,444.43,6-10 Orders
+3370,11,819.6,Above 10 Orders
+937,5,351.11,2-5 Orders
+1252,12,493.67,Above 10 Orders
+2564,10,527.98,6-10 Orders
+2167,13,512.35,Above 10 Orders
+172,10,431.38,6-10 Orders
+1847,11,735.79,Above 10 Orders
+2087,14,842.83,Above 10 Orders
+424,8,695.68,6-10 Orders
+1413,10,350.71,6-10 Orders
+2611,14,972.73,Above 10 Orders
+2766,9,403.15,6-10 Orders
+3848,12,763.38,Above 10 Orders
+284,7,562.02,6-10 Orders
+449,4,312.11,2-5 Orders
+165,14,761.67,Above 10 Orders
+3037,15,1106.85,Above 10 Orders
+176,16,737.08,Above 10 Orders
+3690,15,853.26,Above 10 Orders
+832,7,370.63,6-10 Orders
+1667,8,632.54,6-10 Orders
+3005,10,281.78,6-10 Orders
+3389,5,269.33,2-5 Orders
+1250,9,605.38,6-10 Orders
+799,7,310.6,6-10 Orders
+1460,14,651.56,Above 10 Orders
+3954,13,729.37,Above 10 Orders
+2832,10,505.26,6-10 Orders
+336,13,754.57,Above 10 Orders
+2295,21,1320.65,Above 10 Orders
+1094,10,495.62,6-10 Orders
+1757,15,901.54,Above 10 Orders
+253,15,809.32,Above 10 Orders
+791,12,586.86,Above 10 Orders
+2089,14,994.1,Above 10 Orders
+1528,10,631.73,6-10 Orders
+1907,14,1066.2,Above 10 Orders
+3650,12,909.76,Above 10 Orders
+669,7,290.81,6-10 Orders
+1523,8,295.5,6-10 Orders
+3485,14,681.79,Above 10 Orders
+3915,15,1075.79,Above 10 Orders
+3615,11,666.41,Above 10 Orders
+283,8,669.12,6-10 Orders
+2221,7,351.04,6-10 Orders
+210,8,470.94,6-10 Orders
+127,8,388.65,6-10 Orders
+887,10,511.64,6-10 Orders
+2624,12,676.31,Above 10 Orders
+605,10,450.47,6-10 Orders
+1675,8,703.43,6-10 Orders
+607,17,1387.09,Above 10 Orders
+1909,11,475.0,Above 10 Orders
+3734,9,461.94,6-10 Orders
+2752,13,877.48,Above 10 Orders
+227,9,565.82,6-10 Orders
+1632,7,507.5,6-10 Orders
+3231,8,344.7,6-10 Orders
+2398,13,699.29,Above 10 Orders
+3796,8,436.69,6-10 Orders
+1940,11,834.56,Above 10 Orders
+3406,7,304.36,6-10 Orders
+3491,9,647.9,6-10 Orders
+673,14,942.03,Above 10 Orders
+1148,14,864.95,Above 10 Orders
+3891,5,198.66,2-5 Orders
+1513,12,867.89,Above 10 Orders
+3117,13,802.95,Above 10 Orders
+1350,11,695.04,Above 10 Orders
+1022,8,406.21,6-10 Orders
+1187,9,377.86,6-10 Orders
+69,14,857.42,Above 10 Orders
+521,11,572.03,Above 10 Orders
+3332,14,707.35,Above 10 Orders
+1354,10,1004.34,6-10 Orders
+1562,13,691.9,Above 10 Orders
+2869,8,643.03,6-10 Orders
+3851,5,156.14,2-5 Orders
+638,17,1043.73,Above 10 Orders
+381,17,932.85,Above 10 Orders
+349,7,270.29,6-10 Orders
+637,10,669.51,6-10 Orders
+95,8,361.44,6-10 Orders
+173,12,733.6,Above 10 Orders
+2327,14,816.64,Above 10 Orders
+47,8,389.96,6-10 Orders
+3666,8,317.24,6-10 Orders
+250,11,793.57,Above 10 Orders
+1740,10,420.25,6-10 Orders
+1230,11,628.23,Above 10 Orders
+1541,11,468.2,Above 10 Orders
+1406,10,600.8,6-10 Orders
+2514,14,505.46,Above 10 Orders
+2185,5,416.6,2-5 Orders
+1473,9,661.52,6-10 Orders
+2063,10,743.64,6-10 Orders
+3889,6,347.23,6-10 Orders
+3020,4,185.85,2-5 Orders
+2234,12,657.58,Above 10 Orders
+434,14,728.72,Above 10 Orders
+1055,11,531.65,Above 10 Orders
+599,9,653.13,6-10 Orders
+2275,11,641.68,Above 10 Orders
+1012,12,537.05,Above 10 Orders
+2439,10,711.25,6-10 Orders
+3274,15,755.71,Above 10 Orders
+3219,12,820.77,Above 10 Orders
+1139,12,665.37,Above 10 Orders
+2576,12,448.65,Above 10 Orders
+3211,13,903.63,Above 10 Orders
+6,12,691.35,Above 10 Orders
+2008,14,884.55,Above 10 Orders
+2370,6,430.08,6-10 Orders
+2561,14,583.85,Above 10 Orders
+2776,10,730.52,6-10 Orders
+2672,10,516.18,6-10 Orders
+2098,5,215.36,2-5 Orders
+3831,14,719.34,Above 10 Orders
+2570,11,877.47,Above 10 Orders
+1349,9,757.66,6-10 Orders
+1329,8,359.18,6-10 Orders
+1248,9,523.44,6-10 Orders
+989,11,616.68,Above 10 Orders
+1496,9,583.41,6-10 Orders
+1896,7,370.98,6-10 Orders
+770,16,1018.98,Above 10 Orders
+1602,16,867.88,Above 10 Orders
+678,14,1104.07,Above 10 Orders
+11,7,422.21,6-10 Orders
+1023,12,723.63,Above 10 Orders
+2812,12,514.62,Above 10 Orders
+2409,8,591.13,6-10 Orders
+2653,11,815.53,Above 10 Orders
+2168,8,244.18,6-10 Orders
+180,11,422.97,Above 10 Orders
+126,9,786.11,6-10 Orders
+3969,10,505.71,6-10 Orders
+2489,14,1074.09,Above 10 Orders
+1067,11,414.08,Above 10 Orders
+1300,7,437.23,6-10 Orders
+1807,10,718.82,6-10 Orders
+1628,11,894.52,Above 10 Orders
+555,7,226.66,6-10 Orders
+2200,16,680.67,Above 10 Orders
+260,12,733.82,Above 10 Orders
+2412,17,933.18,Above 10 Orders
+3606,8,437.3,6-10 Orders
+63,10,594.91,6-10 Orders
+3797,9,252.11,6-10 Orders
+1781,9,798.56,6-10 Orders
+3326,7,526.99,6-10 Orders
+1238,11,513.65,Above 10 Orders
+3913,10,727.19,6-10 Orders
+885,11,1005.3,Above 10 Orders
+3440,12,702.5,Above 10 Orders
+1759,6,456.6,6-10 Orders
+2445,7,422.5,6-10 Orders
+1504,9,570.74,6-10 Orders
+633,12,793.49,Above 10 Orders
+2894,12,486.37,Above 10 Orders
+532,15,731.82,Above 10 Orders
+3774,9,481.53,6-10 Orders
+2348,14,523.36,Above 10 Orders
+2446,8,575.47,6-10 Orders
+3529,9,505.74,6-10 Orders
+3264,8,684.93,6-10 Orders
+142,14,780.03,Above 10 Orders
+3730,7,585.18,6-10 Orders
+2613,8,441.78,6-10 Orders
+949,13,1026.83,Above 10 Orders
+1284,13,607.16,Above 10 Orders
+2081,15,700.7,Above 10 Orders
+668,10,602.91,6-10 Orders
+340,13,881.95,Above 10 Orders
+1912,10,653.14,6-10 Orders
+453,11,566.97,Above 10 Orders
+3810,10,662.28,6-10 Orders
+2910,6,329.53,6-10 Orders
+3251,19,991.26,Above 10 Orders
+1482,8,437.61,6-10 Orders
+416,9,488.13,6-10 Orders
+3257,14,572.24,Above 10 Orders
+3447,12,838.91,Above 10 Orders
+3583,12,614.21,Above 10 Orders
+3927,10,838.41,6-10 Orders
+2654,18,938.86,Above 10 Orders
+1794,7,450.19,6-10 Orders
+195,11,857.11,Above 10 Orders
+2749,12,785.44,Above 10 Orders
+3635,10,521.93,6-10 Orders
+2154,22,1556.57,Above 10 Orders
+2696,16,1123.2,Above 10 Orders
+2427,8,428.44,6-10 Orders
+2115,12,496.5,Above 10 Orders
+1982,16,860.91,Above 10 Orders
+68,11,622.68,Above 10 Orders
+1293,5,238.72,2-5 Orders
+2757,13,772.21,Above 10 Orders
+1063,7,304.3,6-10 Orders
+860,13,880.16,Above 10 Orders
+814,10,634.91,6-10 Orders
+3933,7,489.2,6-10 Orders
+3836,7,541.46,6-10 Orders
+1947,9,757.58,6-10 Orders
+3508,13,801.02,Above 10 Orders
+3552,13,690.39,Above 10 Orders
+308,10,662.81,6-10 Orders
+2371,14,839.94,Above 10 Orders
+1589,18,1083.93,Above 10 Orders
+3826,18,1205.62,Above 10 Orders
+2419,10,722.05,6-10 Orders
+2802,11,419.88,Above 10 Orders
+3078,12,769.13,Above 10 Orders
+781,13,832.72,Above 10 Orders
+371,10,491.16,6-10 Orders
+3448,13,644.69,Above 10 Orders
+594,12,634.96,Above 10 Orders
+1526,7,417.48,6-10 Orders
+1988,15,633.88,Above 10 Orders
+3458,9,561.4,6-10 Orders
+2783,8,549.98,6-10 Orders
+62,9,626.83,6-10 Orders
+2155,14,746.19,Above 10 Orders
+2608,10,409.87,6-10 Orders
+3060,12,496.18,Above 10 Orders
+2796,11,707.23,Above 10 Orders
+82,7,263.85,6-10 Orders
+1087,11,870.72,Above 10 Orders
+985,14,712.28,Above 10 Orders
+3762,13,949.4,Above 10 Orders
+3752,9,483.8,6-10 Orders
+3234,17,1297.62,Above 10 Orders
+3270,6,414.72,6-10 Orders
+1712,13,656.8,Above 10 Orders
+2777,11,714.88,Above 10 Orders
+3921,13,722.38,Above 10 Orders
+2206,5,217.9,2-5 Orders
+680,10,481.44,6-10 Orders
+376,14,803.35,Above 10 Orders
+2064,3,130.77,2-5 Orders
+1928,8,694.98,6-10 Orders
+3025,12,651.27,Above 10 Orders
+1645,9,434.21,6-10 Orders
+307,10,801.92,6-10 Orders
+2748,13,729.07,Above 10 Orders
+827,10,523.67,6-10 Orders
+1863,11,651.83,Above 10 Orders
+3317,8,566.5,6-10 Orders
+1768,13,808.69,Above 10 Orders
+2970,16,1059.71,Above 10 Orders
+96,12,450.96,Above 10 Orders
+3259,10,651.35,6-10 Orders
+2905,12,583.75,Above 10 Orders
+3776,15,511.49,Above 10 Orders
+2627,11,762.63,Above 10 Orders
+3733,12,478.47,Above 10 Orders
+2429,10,403.49,6-10 Orders
+2018,17,973.79,Above 10 Orders
+3607,11,563.88,Above 10 Orders
+3335,11,647.81,Above 10 Orders
+443,7,451.02,6-10 Orders
+3262,12,734.35,Above 10 Orders
+1590,9,442.56,6-10 Orders
+759,13,696.66,Above 10 Orders
+1210,8,459.75,6-10 Orders
+2822,18,1034.33,Above 10 Orders
+1,12,590.45,Above 10 Orders
+2577,11,577.5,Above 10 Orders
+2563,14,1105.76,Above 10 Orders
+3084,11,522.03,Above 10 Orders
+267,7,383.78,6-10 Orders
+3596,12,691.42,Above 10 Orders
+1995,11,927.0,Above 10 Orders
+17,9,567.16,6-10 Orders
+3741,9,455.88,6-10 Orders
+2447,10,631.88,6-10 Orders
+3718,10,664.18,6-10 Orders
+1637,7,287.91,6-10 Orders
+2233,11,625.74,Above 10 Orders
+2193,13,737.5,Above 10 Orders
+1952,13,336.51,Above 10 Orders
+809,16,1094.58,Above 10 Orders
+2716,7,658.28,6-10 Orders
+3815,17,980.47,Above 10 Orders
+111,8,489.38,6-10 Orders
+2669,13,801.32,Above 10 Orders
+2381,14,896.75,Above 10 Orders
+2848,15,829.94,Above 10 Orders
+446,11,529.41,Above 10 Orders
+3545,14,1049.7,Above 10 Orders
+3356,8,582.29,6-10 Orders
+737,13,731.49,Above 10 Orders
+3827,10,536.91,6-10 Orders
+220,13,650.04,Above 10 Orders
+558,17,816.12,Above 10 Orders
+1351,7,469.25,6-10 Orders
+1499,14,1056.03,Above 10 Orders
+2019,15,725.97,Above 10 Orders
+639,11,754.18,Above 10 Orders
+3783,7,398.47,6-10 Orders
+354,10,714.23,6-10 Orders
+556,11,818.04,Above 10 Orders
+262,11,493.95,Above 10 Orders
+976,11,515.72,Above 10 Orders
+18,10,597.22,6-10 Orders
+3920,9,683.03,6-10 Orders
+1728,10,380.18,6-10 Orders
+3664,8,415.44,6-10 Orders
+3359,11,665.53,Above 10 Orders
+2418,10,545.88,6-10 Orders
+2793,9,734.65,6-10 Orders
+1785,9,513.12,6-10 Orders
+1105,11,417.36,Above 10 Orders
+1642,10,535.61,6-10 Orders
+2632,8,759.68,6-10 Orders
+2593,8,196.03,6-10 Orders
+337,11,432.18,Above 10 Orders
+1188,8,349.8,6-10 Orders
+358,11,564.56,Above 10 Orders
+727,9,644.3,6-10 Orders
+726,12,715.74,Above 10 Orders
+2580,10,802.81,6-10 Orders
+1402,8,546.28,6-10 Orders
+840,11,542.37,Above 10 Orders
+894,3,196.07,2-5 Orders
+2067,16,1077.02,Above 10 Orders
+3502,11,543.73,Above 10 Orders
+515,8,455.41,6-10 Orders
+2835,14,765.39,Above 10 Orders
+931,11,562.23,Above 10 Orders
+490,12,675.87,Above 10 Orders
+1132,11,650.35,Above 10 Orders
+3655,13,641.62,Above 10 Orders
+2141,9,547.65,6-10 Orders
+1292,11,633.49,Above 10 Orders
+3619,11,568.43,Above 10 Orders
+272,13,547.78,Above 10 Orders
+3303,8,592.19,6-10 Orders
+1372,18,1127.1,Above 10 Orders
+3416,7,738.86,6-10 Orders
+2189,17,1106.92,Above 10 Orders
+2041,18,1072.11,Above 10 Orders
+3153,6,362.59,6-10 Orders
+2719,9,618.35,6-10 Orders
+1449,13,812.01,Above 10 Orders
+342,13,969.19,Above 10 Orders
+2969,11,583.81,Above 10 Orders
+3757,8,353.31,6-10 Orders
+1517,8,401.55,6-10 Orders
+81,10,653.7,6-10 Orders
+3705,9,547.85,6-10 Orders
+2097,10,508.79,6-10 Orders
+2977,18,776.2,Above 10 Orders
+2138,21,1222.09,Above 10 Orders
+2787,12,641.11,Above 10 Orders
+3222,6,252.98,6-10 Orders
+1702,10,615.06,6-10 Orders
+2466,10,483.19,6-10 Orders
+3720,10,790.09,6-10 Orders
+2806,7,300.05,6-10 Orders
+2424,8,476.99,6-10 Orders
+1459,7,506.43,6-10 Orders
+516,8,321.12,6-10 Orders
+3817,9,502.65,6-10 Orders
+775,17,698.77,Above 10 Orders
+3729,12,546.63,Above 10 Orders
+387,8,292.04,6-10 Orders
+3160,8,714.71,6-10 Orders
+292,12,820.6,Above 10 Orders
+933,12,768.91,Above 10 Orders
+553,7,427.77,6-10 Orders
+460,8,581.16,6-10 Orders
+3987,8,366.65,6-10 Orders
+1961,8,445.48,6-10 Orders
+2259,6,373.52,6-10 Orders
+2377,11,814.68,Above 10 Orders
+3950,10,498.78,6-10 Orders
+1202,11,362.75,Above 10 Orders
+993,8,536.14,6-10 Orders
+3652,11,673.15,Above 10 Orders
+904,9,499.29,6-10 Orders
+2351,13,666.73,Above 10 Orders
+3255,10,486.92,6-10 Orders
+940,20,1185.73,Above 10 Orders
+2392,11,586.74,Above 10 Orders
+45,15,930.16,Above 10 Orders
+738,13,705.64,Above 10 Orders
+2670,15,797.21,Above 10 Orders
+431,12,818.31,Above 10 Orders
+67,5,175.18,2-5 Orders
+1431,8,524.56,6-10 Orders
+2841,15,978.88,Above 10 Orders
+116,13,667.15,Above 10 Orders
+3829,15,1040.32,Above 10 Orders
+55,10,427.92,6-10 Orders
+2987,16,1051.68,Above 10 Orders
+3070,11,878.25,Above 10 Orders
+2884,14,784.96,Above 10 Orders
+2906,12,862.8,Above 10 Orders
+598,14,746.97,Above 10 Orders
+550,15,781.99,Above 10 Orders
+922,8,288.03,6-10 Orders
+740,13,691.39,Above 10 Orders
+902,15,785.54,Above 10 Orders
+1288,16,784.57,Above 10 Orders
+1619,9,680.56,6-10 Orders
+2516,9,441.16,6-10 Orders
+3188,6,236.26,6-10 Orders
+289,9,597.48,6-10 Orders
+3859,7,495.91,6-10 Orders
+1725,11,614.34,Above 10 Orders
+585,10,565.81,6-10 Orders
+1880,8,681.72,6-10 Orders
+936,10,758.26,6-10 Orders
+2039,7,470.97,6-10 Orders
+2623,12,593.47,Above 10 Orders
+1121,11,697.72,Above 10 Orders
+377,9,444.79,6-10 Orders
+2294,7,325.05,6-10 Orders
+923,9,519.7,6-10 Orders
+3799,7,278.68,6-10 Orders
+3136,11,721.14,Above 10 Orders
+730,13,600.58,Above 10 Orders
+3320,10,470.14,6-10 Orders
+1649,11,644.36,Above 10 Orders
+1024,9,386.16,6-10 Orders
+1575,7,601.01,6-10 Orders
+136,10,443.76,6-10 Orders
+2745,9,450.98,6-10 Orders
+2266,13,739.31,Above 10 Orders
+2061,6,396.93,6-10 Orders
+648,12,648.46,Above 10 Orders
+2026,14,1009.08,Above 10 Orders
+3422,6,503.7,6-10 Orders
+1689,10,595.37,6-10 Orders
+3074,9,483.01,6-10 Orders
+1718,13,730.32,Above 10 Orders
+3424,10,522.57,6-10 Orders
+2015,16,818.22,Above 10 Orders
+2853,13,1027.87,Above 10 Orders
+1258,13,712.57,Above 10 Orders
+1100,9,561.37,6-10 Orders
+1658,12,613.65,Above 10 Orders
+1774,10,653.16,6-10 Orders
+3667,9,624.72,6-10 Orders
+1243,8,329.81,6-10 Orders
+2420,14,971.37,Above 10 Orders
+1434,6,406.09,6-10 Orders
+2645,5,354.88,2-5 Orders
+3186,11,701.01,Above 10 Orders
+1323,12,628.64,Above 10 Orders
+2763,10,368.75,6-10 Orders
+3750,12,816.57,Above 10 Orders
+2215,10,497.0,6-10 Orders
+2396,13,954.33,Above 10 Orders
+3554,13,727.77,Above 10 Orders
+905,7,383.02,6-10 Orders
+662,11,816.77,Above 10 Orders
+2799,12,674.22,Above 10 Orders
+2010,5,254.16,2-5 Orders
+862,9,389.57,6-10 Orders
+1529,14,571.58,Above 10 Orders
+1050,7,392.45,6-10 Orders
+3134,10,637.82,6-10 Orders
+2052,12,913.48,Above 10 Orders
+233,10,548.45,6-10 Orders
+2856,14,1153.13,Above 10 Orders
+2362,10,601.39,6-10 Orders
+1182,7,455.23,6-10 Orders
+3401,10,545.19,6-10 Orders
+2988,12,775.45,Above 10 Orders
+2407,8,414.52,6-10 Orders
+1870,14,646.19,Above 10 Orders
+2312,5,305.37,2-5 Orders
+2497,10,522.58,6-10 Orders
+3651,11,595.41,Above 10 Orders
+1793,8,492.49,6-10 Orders
+3131,14,800.74,Above 10 Orders
+3474,6,297.25,6-10 Orders
+3176,10,576.61,6-10 Orders
+2105,12,892.28,Above 10 Orders
+3232,8,226.89,6-10 Orders
+124,8,329.17,6-10 Orders
+1862,15,966.98,Above 10 Orders
+2552,16,990.34,Above 10 Orders
+3050,5,350.79,2-5 Orders
+1375,11,695.35,Above 10 Orders
+2921,8,520.59,6-10 Orders
+3242,12,677.58,Above 10 Orders
+3398,9,476.6,6-10 Orders
+1704,8,466.62,6-10 Orders
+3482,12,553.16,Above 10 Orders
+474,9,543.82,6-10 Orders
+3229,14,841.83,Above 10 Orders
+3159,10,578.62,6-10 Orders
+305,12,813.18,Above 10 Orders
+1784,9,615.25,6-10 Orders
+2901,12,694.61,Above 10 Orders
+2880,12,782.99,Above 10 Orders
+2465,9,476.17,6-10 Orders
+3478,10,719.56,6-10 Orders
+363,12,736.34,Above 10 Orders
+2967,11,665.57,Above 10 Orders
+3096,7,361.93,6-10 Orders
+522,9,623.39,6-10 Orders
+3497,10,788.37,6-10 Orders
+1695,7,460.81,6-10 Orders
+2556,16,936.17,Above 10 Orders
+2006,12,748.21,Above 10 Orders
+427,13,831.62,Above 10 Orders
+830,10,586.37,6-10 Orders
+2056,8,536.56,6-10 Orders
+1404,8,476.39,6-10 Orders
+1475,8,596.63,6-10 Orders
+3960,9,332.55,6-10 Orders
+3936,8,446.89,6-10 Orders
+2506,11,590.58,Above 10 Orders
+110,11,752.73,Above 10 Orders
+3980,10,521.03,6-10 Orders
+1733,9,374.49,6-10 Orders
+1795,9,411.8,6-10 Orders
+1194,11,693.45,Above 10 Orders
+1373,9,428.85,6-10 Orders
+3298,10,619.98,6-10 Orders
+2601,11,487.2,Above 10 Orders
+728,19,1094.18,Above 10 Orders
+1636,9,722.5,6-10 Orders
+3548,11,656.53,Above 10 Orders
+294,9,435.75,6-10 Orders
+2762,11,628.12,Above 10 Orders
+1195,12,686.88,Above 10 Orders
+2605,11,315.2,Above 10 Orders
+1822,12,739.57,Above 10 Orders
+314,9,488.79,6-10 Orders
+382,7,469.85,6-10 Orders
+786,11,749.69,Above 10 Orders
+3679,13,694.82,Above 10 Orders
+3660,15,1016.55,Above 10 Orders
+1310,8,580.42,6-10 Orders
+3775,7,280.01,6-10 Orders
+2415,12,1040.92,Above 10 Orders
+546,10,584.84,6-10 Orders
+3507,11,834.84,Above 10 Orders
+3725,16,750.77,Above 10 Orders
+1047,15,706.95,Above 10 Orders
+2979,9,533.04,6-10 Orders
+2817,8,760.95,6-10 Orders
+1729,10,568.5,6-10 Orders
+918,9,488.59,6-10 Orders
+2924,5,318.65,2-5 Orders
+2620,17,1259.97,Above 10 Orders
+276,6,339.57,6-10 Orders
+3819,14,765.58,Above 10 Orders
+2355,12,763.36,Above 10 Orders
+3646,16,969.61,Above 10 Orders
+1507,5,330.83,2-5 Orders
+3352,12,641.74,Above 10 Orders
+2882,11,772.69,Above 10 Orders
+2883,10,632.41,6-10 Orders
+1791,10,436.3,6-10 Orders
+1776,13,803.77,Above 10 Orders
+2473,13,775.08,Above 10 Orders
+1543,12,1053.68,Above 10 Orders
+2417,12,613.99,Above 10 Orders
+1423,5,219.35,2-5 Orders
+1524,17,633.16,Above 10 Orders
+715,11,671.36,Above 10 Orders
+1383,7,328.45,6-10 Orders
+3822,7,196.1,6-10 Orders
+3614,11,622.26,Above 10 Orders
+3870,6,427.3,6-10 Orders
+1599,13,802.22,Above 10 Orders
+2186,12,658.21,Above 10 Orders
+2240,6,399.66,6-10 Orders
+1561,11,834.64,Above 10 Orders
+1568,9,491.4,6-10 Orders
+2107,9,712.76,6-10 Orders
+2012,9,490.4,6-10 Orders
+2499,10,363.51,6-10 Orders
+1545,10,863.16,6-10 Orders
+229,16,1174.32,Above 10 Orders
+2435,15,1115.98,Above 10 Orders
+872,9,540.98,6-10 Orders
+3418,8,380.4,6-10 Orders
+2533,13,718.94,Above 10 Orders
+1963,11,899.53,Above 10 Orders
+1827,9,749.02,6-10 Orders
+3296,10,702.59,6-10 Orders
+2535,14,842.28,Above 10 Orders
+1832,12,812.48,Above 10 Orders
+3587,7,395.58,6-10 Orders
+2582,6,357.48,6-10 Orders
+2558,15,987.82,Above 10 Orders
+1389,15,1069.52,Above 10 Orders
+1166,8,645.67,6-10 Orders
+2804,12,720.41,Above 10 Orders
+831,10,572.8,6-10 Orders
+794,13,858.11,Above 10 Orders
+624,11,703.84,Above 10 Orders
+2261,12,492.25,Above 10 Orders
+2053,11,906.26,Above 10 Orders
+2649,16,932.37,Above 10 Orders
+3590,14,559.67,Above 10 Orders
+2871,10,558.8,6-10 Orders
+3081,10,621.79,6-10 Orders
+1665,15,1106.74,Above 10 Orders
+1652,10,453.68,6-10 Orders
+1306,7,426.14,6-10 Orders
+149,10,524.24,6-10 Orders
+3879,5,365.15,2-5 Orders
+2165,11,659.37,Above 10 Orders
+606,8,534.86,6-10 Orders
+1805,10,646.76,6-10 Orders
+3187,10,526.86,6-10 Orders
+1931,12,734.86,Above 10 Orders
+3004,12,775.7,Above 10 Orders
+2527,16,733.87,Above 10 Orders
+1019,13,1098.49,Above 10 Orders
+3945,14,701.28,Above 10 Orders
+1136,14,835.79,Above 10 Orders
+3469,11,737.45,Above 10 Orders
+3150,13,884.8,Above 10 Orders
+2758,8,539.16,6-10 Orders
+467,10,603.82,6-10 Orders
+31,13,1033.9,Above 10 Orders
+1171,11,495.87,Above 10 Orders
+3777,15,866.65,Above 10 Orders
+2184,6,352.87,6-10 Orders
+3334,10,641.05,6-10 Orders
+2646,11,450.59,Above 10 Orders
+3910,11,419.93,Above 10 Orders
+35,6,444.85,6-10 Orders
+2076,14,1060.99,Above 10 Orders
+2267,9,456.09,6-10 Orders
+1247,15,1114.28,Above 10 Orders
+122,10,559.22,6-10 Orders
+1965,6,283.68,6-10 Orders
+3431,15,994.89,Above 10 Orders
+3731,16,709.46,Above 10 Orders
+3887,4,224.76,2-5 Orders
+2746,9,454.59,6-10 Orders
+3310,11,674.33,Above 10 Orders
+3530,9,546.67,6-10 Orders
+345,16,856.69,Above 10 Orders
+3489,8,526.41,6-10 Orders
+219,16,757.55,Above 10 Orders
+1801,10,376.73,6-10 Orders
+2551,17,888.21,Above 10 Orders
+1572,9,474.01,6-10 Orders
+3314,15,950.0,Above 10 Orders
+296,8,488.56,6-10 Orders
+3049,6,381.39,6-10 Orders
+3537,15,732.39,Above 10 Orders
+3094,9,425.53,6-10 Orders
+1536,16,941.08,Above 10 Orders
+2594,11,464.66,Above 10 Orders
+3013,10,351.53,6-10 Orders
+3281,6,358.37,6-10 Orders
+1803,11,605.01,Above 10 Orders
+1960,13,1274.75,Above 10 Orders
+1537,6,523.37,6-10 Orders
+554,15,804.47,Above 10 Orders
+3453,8,500.36,6-10 Orders
+3089,6,251.73,6-10 Orders
+968,16,1104.79,Above 10 Orders
+3236,13,752.96,Above 10 Orders
+174,17,1171.3,Above 10 Orders
+722,16,1045.5,Above 10 Orders
+3585,7,364.85,6-10 Orders
+3374,7,315.37,6-10 Orders
+1143,9,509.54,6-10 Orders
+1477,15,1066.64,Above 10 Orders
+908,14,1432.0,Above 10 Orders
+1327,15,979.83,Above 10 Orders
+1204,10,538.26,6-10 Orders
+2074,16,748.86,Above 10 Orders
+3427,13,943.74,Above 10 Orders
+2085,6,317.67,6-10 Orders
+3240,7,290.98,6-10 Orders
+3557,13,636.85,Above 10 Orders
+1997,12,658.61,Above 10 Orders
+3648,10,678.98,6-10 Orders
+2152,7,224.15,6-10 Orders
+1079,8,633.54,6-10 Orders
+1876,9,568.62,6-10 Orders
+3000,8,529.52,6-10 Orders
+2939,9,383.59,6-10 Orders
+2953,11,544.86,Above 10 Orders
+960,8,274.26,6-10 Orders
+524,14,702.46,Above 10 Orders
+2394,8,532.62,6-10 Orders
+1588,13,752.33,Above 10 Orders
+1992,13,652.11,Above 10 Orders
+1064,12,872.0,Above 10 Orders
+3511,8,351.46,6-10 Orders
+1917,13,1052.92,Above 10 Orders
+1765,10,443.37,6-10 Orders
+1060,6,316.7,6-10 Orders
+3200,13,916.12,Above 10 Orders
+3216,10,621.58,6-10 Orders
+437,6,433.78,6-10 Orders
+1690,9,637.04,6-10 Orders
+3663,16,780.53,Above 10 Orders
+258,7,600.02,6-10 Orders
+3788,12,706.03,Above 10 Orders
+2671,10,646.5,6-10 Orders
+1603,10,552.64,6-10 Orders
+1501,10,869.5,6-10 Orders
+3890,11,850.29,Above 10 Orders
+1621,10,588.78,6-10 Orders
+2501,9,568.99,6-10 Orders
+351,14,815.9,Above 10 Orders
+2982,11,662.73,Above 10 Orders
+782,14,764.83,Above 10 Orders
+3297,8,385.85,6-10 Orders
+1266,6,350.03,6-10 Orders
+1025,13,530.57,Above 10 Orders
+1278,13,868.13,Above 10 Orders
+1707,11,401.93,Above 10 Orders
+275,12,793.77,Above 10 Orders
+1217,9,619.86,6-10 Orders
+2534,8,589.87,6-10 Orders
+1228,12,623.21,Above 10 Orders
+2306,13,793.12,Above 10 Orders
+333,8,462.65,6-10 Orders
+3574,10,377.04,6-10 Orders
+1400,7,440.86,6-10 Orders
+3183,10,688.05,6-10 Orders
+549,15,840.22,Above 10 Orders
+2520,10,601.99,6-10 Orders
+2086,13,1067.11,Above 10 Orders
+675,12,620.55,Above 10 Orders
+2688,12,570.62,Above 10 Orders
+318,7,457.24,6-10 Orders
+3308,9,544.7,6-10 Orders
+84,7,315.12,6-10 Orders
+44,10,418.3,6-10 Orders
+3974,9,381.48,6-10 Orders
+257,10,652.66,6-10 Orders
+3533,8,496.09,6-10 Orders
+2000,11,476.39,Above 10 Orders
+1465,6,303.22,6-10 Orders
+1865,9,628.4,6-10 Orders
+2256,8,282.75,6-10 Orders
+1688,8,446.23,6-10 Orders
+1177,15,1054.79,Above 10 Orders
+15,16,847.46,Above 10 Orders
+1984,12,732.83,Above 10 Orders
+152,11,591.89,Above 10 Orders
+1366,4,223.71,2-5 Orders
+405,15,832.59,Above 10 Orders
+286,9,754.99,6-10 Orders
+2680,7,512.18,6-10 Orders
+463,12,942.29,Above 10 Orders
+263,8,592.34,6-10 Orders
+3688,10,574.79,6-10 Orders
+413,15,822.03,Above 10 Orders
+2947,7,452.31,6-10 Orders
+265,13,572.57,Above 10 Orders
+36,13,607.44,Above 10 Orders
+131,18,975.1,Above 10 Orders
+1026,7,434.37,6-10 Orders
+3824,12,853.77,Above 10 Orders
+2946,9,405.38,6-10 Orders
+1302,13,806.52,Above 10 Orders
+3384,12,707.85,Above 10 Orders
+1559,13,837.28,Above 10 Orders
+3490,9,878.71,6-10 Orders
+189,10,931.28,6-10 Orders
+1236,13,561.5,Above 10 Orders
+3455,13,607.22,Above 10 Orders
+2625,14,834.04,Above 10 Orders
+1964,8,620.89,6-10 Orders
+543,14,719.44,Above 10 Orders
+1330,10,779.21,6-10 Orders
+3934,14,610.87,Above 10 Orders
+3410,9,268.31,6-10 Orders
+1899,15,859.24,Above 10 Orders
+916,7,247.46,6-10 Orders
+1420,10,603.13,6-10 Orders
+80,12,638.78,Above 10 Orders
+2108,7,643.09,6-10 Orders
+3628,8,450.02,6-10 Orders
+1894,10,605.77,6-10 Orders
+54,8,455.02,6-10 Orders
+2867,12,754.05,Above 10 Orders
+2455,12,855.61,Above 10 Orders
+411,11,824.37,Above 10 Orders
+2474,6,322.78,6-10 Orders
+2020,13,643.17,Above 10 Orders
+2171,9,460.0,6-10 Orders
+530,8,630.6,6-10 Orders
+1548,12,921.99,Above 10 Orders
+2345,12,562.75,Above 10 Orders
+2937,14,812.53,Above 10 Orders
+2539,8,672.16,6-10 Orders
+3130,12,881.97,Above 10 Orders
+3363,14,554.35,Above 10 Orders
+3621,7,406.75,6-10 Orders
+2767,13,732.37,Above 10 Orders
+3414,8,437.22,6-10 Orders
+2738,10,719.31,6-10 Orders
+3059,7,632.39,6-10 Orders
+1555,14,910.96,Above 10 Orders
+3421,9,474.98,6-10 Orders
+1853,14,558.87,Above 10 Orders
+3536,13,1131.83,Above 10 Orders
+505,8,554.06,6-10 Orders
+3577,8,643.16,6-10 Orders
+751,8,611.76,6-10 Orders
+2004,9,907.63,6-10 Orders
+2838,12,544.65,Above 10 Orders
+798,5,281.97,2-5 Orders
+833,12,469.82,Above 10 Orders
+635,14,663.87,Above 10 Orders
+517,11,942.4,Above 10 Orders
+400,8,560.37,6-10 Orders
+2399,10,678.7,6-10 Orders
+3922,7,289.81,6-10 Orders
+129,9,547.43,6-10 Orders
+583,10,526.04,6-10 Orders
+3340,13,745.01,Above 10 Orders
+301,9,381.77,6-10 Orders
+3498,9,419.96,6-10 Orders
+2075,7,293.99,6-10 Orders
+2722,13,793.51,Above 10 Orders
+1068,9,461.1,6-10 Orders
+393,12,590.5,Above 10 Orders
+2462,11,557.36,Above 10 Orders
+3425,10,503.83,6-10 Orders
+1091,15,772.53,Above 10 Orders
+106,9,481.31,6-10 Orders
+3445,7,331.72,6-10 Orders
+2612,13,818.53,Above 10 Orders
+114,6,357.33,6-10 Orders
+646,12,573.11,Above 10 Orders
+1935,12,599.56,Above 10 Orders
+3732,9,543.46,6-10 Orders
+1069,14,608.13,Above 10 Orders
+2203,11,659.06,Above 10 Orders
+858,15,896.12,Above 10 Orders
+3227,13,1062.38,Above 10 Orders
+3055,7,312.62,6-10 Orders
+785,8,454.25,6-10 Orders
+3411,10,641.22,6-10 Orders
+1140,7,414.35,6-10 Orders
+1976,12,667.7,Above 10 Orders
+375,12,794.04,Above 10 Orders
+3746,12,530.35,Above 10 Orders
+3369,11,773.29,Above 10 Orders
+907,12,940.04,Above 10 Orders
+3901,10,676.24,6-10 Orders
+3990,8,363.8,6-10 Orders
+718,8,424.61,6-10 Orders
+3992,12,810.97,Above 10 Orders
+1418,12,941.69,Above 10 Orders
+691,12,616.54,Above 10 Orders
+3601,11,837.44,Above 10 Orders
+1437,11,666.61,Above 10 Orders
+2013,10,670.62,6-10 Orders
+503,14,1001.18,Above 10 Orders
+1495,10,601.72,6-10 Orders
+3395,15,767.75,Above 10 Orders
+859,15,762.0,Above 10 Orders
+2981,9,675.41,6-10 Orders
+462,8,361.25,6-10 Orders
+2440,5,179.2,2-5 Orders
+16,13,778.98,Above 10 Orders
+1189,6,394.71,6-10 Orders
+2196,5,232.51,2-5 Orders
+3567,6,255.3,6-10 Orders
+869,9,547.76,6-10 Orders
+1879,7,353.72,6-10 Orders
+1856,8,763.98,6-10 Orders
+3245,15,1039.0,Above 10 Orders
+2309,8,627.49,6-10 Orders
+3208,11,494.53,Above 10 Orders
+1842,9,387.3,6-10 Orders
+852,4,277.92,2-5 Orders
+3653,8,544.82,6-10 Orders
+3331,11,803.82,Above 10 Orders
+476,11,499.32,Above 10 Orders
+3896,16,948.75,Above 10 Orders
+2384,13,726.2,Above 10 Orders
+760,10,620.43,6-10 Orders
+951,4,150.08,2-5 Orders
+1550,14,779.43,Above 10 Orders
+2432,14,780.82,Above 10 Orders
+991,11,520.21,Above 10 Orders
+1279,6,333.47,6-10 Orders
+1532,9,657.8,6-10 Orders
+1668,8,672.5,6-10 Orders
+3654,14,880.09,Above 10 Orders
+2496,11,868.15,Above 10 Orders
+1836,10,498.45,6-10 Orders
+350,12,592.98,Above 10 Orders
+3147,9,504.56,6-10 Orders
+179,7,406.88,6-10 Orders
+1678,9,553.95,6-10 Orders
+3809,9,506.82,6-10 Orders
+2477,13,784.08,Above 10 Orders
+1361,10,584.87,6-10 Orders
+1390,12,551.4,Above 10 Orders
+25,13,894.76,Above 10 Orders
+1435,14,728.77,Above 10 Orders
+574,5,437.39,2-5 Orders
+588,10,668.68,6-10 Orders
+2994,8,388.85,6-10 Orders
+3030,6,403.71,6-10 Orders
+1639,14,1002.09,Above 10 Orders
+773,11,939.71,Above 10 Orders
+2059,11,891.34,Above 10 Orders
+2976,10,532.74,6-10 Orders
+657,6,281.99,6-10 Orders
+42,13,846.32,Above 10 Orders
+1860,15,1006.41,Above 10 Orders
+3753,14,890.27,Above 10 Orders
+3916,7,300.43,6-10 Orders
+1620,11,705.56,Above 10 Orders
+1322,8,639.6,6-10 Orders
+178,14,769.84,Above 10 Orders
+2482,9,597.85,6-10 Orders
+2734,15,978.82,Above 10 Orders
+175,11,866.61,Above 10 Orders
+3676,17,1275.84,Above 10 Orders
+3505,10,758.7,6-10 Orders
+343,10,639.12,6-10 Orders
+2557,10,609.3,6-10 Orders
+2628,11,547.61,Above 10 Orders
+1546,8,427.63,6-10 Orders
+2913,14,1064.42,Above 10 Orders
+2318,10,517.8,6-10 Orders
+1893,12,625.81,Above 10 Orders
+2875,9,479.65,6-10 Orders
+3140,11,676.27,Above 10 Orders
+3253,14,770.69,Above 10 Orders
+2662,19,1383.0,Above 10 Orders
+2927,11,985.08,Above 10 Orders
+2830,7,329.07,6-10 Orders
+3423,11,897.69,Above 10 Orders
+906,12,799.11,Above 10 Orders
+2521,9,543.47,6-10 Orders
+3658,15,754.34,Above 10 Orders
+3534,12,682.97,Above 10 Orders
+1623,13,546.84,Above 10 Orders
+1669,12,522.0,Above 10 Orders
+97,12,659.78,Above 10 Orders
+3841,9,535.3,6-10 Orders
+2129,7,269.0,6-10 Orders
+865,12,602.46,Above 10 Orders
+224,6,489.32,6-10 Orders
+1353,11,659.86,Above 10 Orders
+3748,13,973.19,Above 10 Orders
+1701,7,359.83,6-10 Orders
+616,13,629.03,Above 10 Orders
+4,6,317.93,6-10 Orders
+3171,10,680.21,6-10 Orders
+1199,8,354.75,6-10 Orders
+959,12,799.05,Above 10 Orders
+1790,12,809.53,Above 10 Orders
+2065,7,483.48,6-10 Orders
+2457,13,734.11,Above 10 Orders
+2846,11,591.1,Above 10 Orders
+1691,13,835.52,Above 10 Orders
+910,15,950.06,Above 10 Orders
+3289,9,425.71,6-10 Orders
+197,7,294.44,6-10 Orders
+528,5,518.29,2-5 Orders
+703,11,454.99,Above 10 Orders
+1656,6,294.35,6-10 Orders
+1234,5,281.17,2-5 Orders
+3518,9,519.4,6-10 Orders
+1936,9,811.79,6-10 Orders
+538,12,755.95,Above 10 Orders
+2944,8,470.92,6-10 Orders
+3382,11,640.43,Above 10 Orders
+99,9,526.99,6-10 Orders
+355,15,892.6,Above 10 Orders
+1376,10,530.41,6-10 Orders
+912,16,1381.14,Above 10 Orders
+3364,5,386.52,2-5 Orders
+611,7,375.47,6-10 Orders
+3674,7,425.5,6-10 Orders
+2340,9,477.6,6-10 Orders
+2567,9,498.99,6-10 Orders
+1487,16,877.03,Above 10 Orders
+1102,9,448.73,6-10 Orders
+2278,10,518.97,6-10 Orders
+1036,11,512.62,Above 10 Orders
+1834,8,414.85,6-10 Orders
+1845,10,611.09,6-10 Orders
+1508,8,308.94,6-10 Orders
+1884,7,455.31,6-10 Orders
+473,15,847.59,Above 10 Orders
+2892,15,1046.73,Above 10 Orders
+3638,8,471.79,6-10 Orders
+3378,11,996.6,Above 10 Orders
+3580,8,395.2,6-10 Orders
+3173,14,645.34,Above 10 Orders
+3024,10,550.64,6-10 Orders
+1120,13,770.05,Above 10 Orders
+3375,15,1202.19,Above 10 Orders
+102,8,353.97,6-10 Orders
+2948,6,328.64,6-10 Orders
+3127,19,1241.84,Above 10 Orders
+3052,12,1093.85,Above 10 Orders
+2881,12,851.78,Above 10 Orders
+3825,18,1072.97,Above 10 Orders
+676,14,725.4,Above 10 Orders
+3307,16,1063.54,Above 10 Orders
+3400,8,351.37,6-10 Orders
+2837,11,642.24,Above 10 Orders
+3765,15,742.11,Above 10 Orders
+1509,15,916.16,Above 10 Orders
+2588,10,682.65,6-10 Orders
+1980,8,308.6,6-10 Orders
+3430,7,340.34,6-10 Orders
+765,11,655.82,Above 10 Orders
+1289,8,386.23,6-10 Orders
+3429,7,297.25,6-10 Orders
+2378,19,1147.5,Above 10 Orders
+369,6,489.99,6-10 Orders
+3138,8,376.39,6-10 Orders
+1082,12,808.49,Above 10 Orders
+2126,13,774.07,Above 10 Orders
+998,7,398.88,6-10 Orders
+1314,11,715.78,Above 10 Orders
+3811,6,462.63,6-10 Orders
+98,17,1353.57,Above 10 Orders
+3993,7,334.61,6-10 Orders
+2675,9,604.13,6-10 Orders
+1581,6,544.7,6-10 Orders
+1710,13,851.01,Above 10 Orders
+3956,12,661.16,Above 10 Orders
+87,14,685.81,Above 10 Orders
+2255,9,794.56,6-10 Orders
+644,18,983.24,Above 10 Orders
+2055,7,489.45,6-10 Orders
+2344,9,413.49,6-10 Orders
+3850,13,699.77,Above 10 Orders
+1371,11,789.33,Above 10 Orders
+1882,7,379.83,6-10 Orders
+2512,9,627.23,6-10 Orders
+1158,9,338.48,6-10 Orders
+2636,8,602.37,6-10 Orders
+2780,9,737.72,6-10 Orders
+109,14,829.78,Above 10 Orders
+3807,10,496.11,6-10 Orders
+2014,9,623.99,6-10 Orders
+1672,6,489.33,6-10 Orders
+2117,13,664.35,Above 10 Orders
+159,8,439.86,6-10 Orders
+2877,11,676.99,Above 10 Orders
+1221,10,590.13,6-10 Orders
+2929,16,1062.21,Above 10 Orders
+714,11,901.09,Above 10 Orders
+3198,9,575.02,6-10 Orders
+2484,10,369.84,6-10 Orders
+595,10,577.62,6-10 Orders
+2845,12,1087.36,Above 10 Orders
+74,14,1204.21,Above 10 Orders
+2604,7,577.32,6-10 Orders
+190,12,490.17,Above 10 Orders
+103,18,1141.92,Above 10 Orders
+1502,11,760.12,Above 10 Orders
+1101,12,567.34,Above 10 Orders
+3966,16,1218.08,Above 10 Orders
+2164,13,595.56,Above 10 Orders
+3316,9,377.51,6-10 Orders
+2858,11,594.14,Above 10 Orders
+3540,11,564.19,Above 10 Orders
+795,9,403.04,6-10 Orders
+2478,9,629.66,6-10 Orders
+2213,9,456.88,6-10 Orders
+1231,9,435.53,6-10 Orders
+88,10,688.38,6-10 Orders
+436,9,549.65,6-10 Orders
+484,11,789.38,Above 10 Orders
+2730,8,361.84,6-10 Orders
+1161,5,330.92,2-5 Orders
+769,8,475.01,6-10 Orders
+2585,13,664.46,Above 10 Orders
+2579,13,866.48,Above 10 Orders
+1653,18,1027.61,Above 10 Orders
+386,13,852.5,Above 10 Orders
+3484,7,438.76,6-10 Orders
+1800,13,714.33,Above 10 Orders
+1224,10,896.35,6-10 Orders
+3065,10,623.53,6-10 Orders
+3026,9,633.92,6-10 Orders
+1534,10,619.3,6-10 Orders
+3476,11,409.6,Above 10 Orders
+2515,10,445.09,6-10 Orders
+3295,11,751.02,Above 10 Orders
+756,15,1052.95,Above 10 Orders
+1444,10,537.23,6-10 Orders
+2124,5,308.66,2-5 Orders
+94,8,419.21,6-10 Orders
+2824,11,612.55,Above 10 Orders
+2040,9,369.65,6-10 Orders
+3135,10,555.06,6-10 Orders
+359,14,826.49,Above 10 Orders
+1727,11,639.38,Above 10 Orders
+3149,9,1020.31,6-10 Orders
+1374,8,500.86,6-10 Orders
+1109,13,528.14,Above 10 Orders
+1399,10,560.57,6-10 Orders
+3818,7,353.98,6-10 Orders
+919,8,343.08,6-10 Orders
+3121,10,848.26,6-10 Orders
+3041,10,514.92,6-10 Orders
+2144,11,803.27,Above 10 Orders
+2538,11,683.36,Above 10 Orders
+385,14,972.96,Above 10 Orders
+3677,6,403.67,6-10 Orders
+618,7,494.53,6-10 Orders
+1110,10,575.09,6-10 Orders
+184,9,636.88,6-10 Orders
+1580,9,599.86,6-10 Orders
+1377,7,381.91,6-10 Orders
+3466,6,257.93,6-10 Orders
+1627,16,1038.87,Above 10 Orders
+2815,13,658.42,Above 10 Orders
+1716,13,967.36,Above 10 Orders
+3926,11,903.26,Above 10 Orders
+1089,12,751.88,Above 10 Orders
+2104,11,679.62,Above 10 Orders
+2431,9,610.69,6-10 Orders
+3661,9,515.06,6-10 Orders
+1989,5,255.95,2-5 Orders
+1663,9,703.11,6-10 Orders
+3106,7,479.43,6-10 Orders
+2096,3,191.7,2-5 Orders
+3644,9,563.28,6-10 Orders
+3682,7,397.91,6-10 Orders
+752,11,598.97,Above 10 Orders
+3439,11,592.51,Above 10 Orders
+2122,12,743.29,Above 10 Orders
+3789,10,646.6,6-10 Orders
+745,8,507.04,6-10 Orders
+1379,8,407.88,6-10 Orders
+1090,8,434.86,6-10 Orders
+2090,8,574.51,6-10 Orders
+3882,11,609.68,Above 10 Orders
+2268,10,396.39,6-10 Orders
+3597,14,814.52,Above 10 Orders
+1346,15,671.58,Above 10 Orders
+746,9,716.73,6-10 Orders
+1095,9,904.07,6-10 Orders
+2287,11,470.25,Above 10 Orders
+2642,6,302.37,6-10 Orders
+3142,3,249.03,2-5 Orders
+3900,10,325.33,6-10 Orders
+3471,11,763.62,Above 10 Orders
+625,11,529.47,Above 10 Orders
+2066,11,579.64,Above 10 Orders
+3975,8,483.84,6-10 Orders
+3853,8,576.75,6-10 Orders
+3500,4,158.87,2-5 Orders
+2640,6,233.44,6-10 Orders
+2916,13,853.03,Above 10 Orders
+839,11,698.63,Above 10 Orders
+1595,9,669.84,6-10 Orders
+2051,13,1031.22,Above 10 Orders
+1883,9,588.82,6-10 Orders
+1993,10,807.86,6-10 Orders
+3071,8,668.67,6-10 Orders
+3899,10,576.55,6-10 Orders
+2307,11,1064.08,Above 10 Orders
+2729,5,386.86,2-5 Orders
+3203,5,250.25,2-5 Orders
+3911,15,744.45,Above 10 Orders
+2216,11,671.59,Above 10 Orders
+2249,4,328.4,2-5 Orders
+429,9,756.91,6-10 Orders
+3163,7,331.07,6-10 Orders
+3761,13,629.37,Above 10 Orders
+596,11,724.08,Above 10 Orders
+3872,7,386.9,6-10 Orders
+364,17,967.66,Above 10 Orders
+3021,5,170.96,2-5 Orders
+2661,17,973.1,Above 10 Orders
+1282,13,839.63,Above 10 Orders
+3286,13,962.34,Above 10 Orders
+2120,11,567.52,Above 10 Orders
+2820,13,698.51,Above 10 Orders
+392,14,830.57,Above 10 Orders
+3743,9,438.0,6-10 Orders
+1150,16,1124.56,Above 10 Orders
+3386,8,455.17,6-10 Orders
+1267,9,601.11,6-10 Orders
+3083,7,552.9,6-10 Orders
+665,13,781.34,Above 10 Orders
+2849,6,318.76,6-10 Orders
+1164,9,421.43,6-10 Orders
+2524,7,755.6,6-10 Orders
+2592,11,699.49,Above 10 Orders
+2648,7,487.54,6-10 Orders
+33,10,509.7,6-10 Orders
+3787,11,960.63,Above 10 Orders
+1051,18,1291.37,Above 10 Orders
+3040,11,771.49,Above 10 Orders
+597,18,1003.18,Above 10 Orders
+2243,14,594.76,Above 10 Orders
+1009,6,370.44,6-10 Orders
+651,12,803.92,Above 10 Orders
+1213,11,519.25,Above 10 Orders
+483,6,339.46,6-10 Orders
+3294,8,498.68,6-10 Orders
+91,9,500.21,6-10 Orders
+535,12,855.29,Above 10 Orders
+659,6,595.24,6-10 Orders
+2009,9,508.4,6-10 Orders
+2225,14,774.39,Above 10 Orders
+169,9,552.09,6-10 Orders
+1634,11,803.24,Above 10 Orders
+871,10,467.46,6-10 Orders
+3973,10,692.43,6-10 Orders
+764,14,825.69,Above 10 Orders
+3155,7,556.3,6-10 Orders
+2491,7,483.13,6-10 Orders
+1684,10,646.04,6-10 Orders
+1708,13,768.2,Above 10 Orders
+1065,15,1486.61,Above 10 Orders
+1419,6,352.24,6-10 Orders
+1061,13,625.47,Above 10 Orders
+1222,14,751.59,Above 10 Orders
+3170,14,813.21,Above 10 Orders
+3522,12,947.18,Above 10 Orders
+2357,8,489.51,6-10 Orders
+2803,9,471.61,6-10 Orders
+3433,9,900.23,6-10 Orders
+1813,13,737.27,Above 10 Orders
+299,12,1052.71,Above 10 Orders
+803,5,431.7,2-5 Orders
+3906,9,822.02,6-10 Orders
+579,9,580.73,6-10 Orders
+2458,14,549.96,Above 10 Orders
+3371,6,418.88,6-10 Orders
+1823,14,855.6,Above 10 Orders
+492,5,331.07,2-5 Orders
+3678,11,581.82,Above 10 Orders
+2023,15,1037.48,Above 10 Orders
+3338,10,733.96,6-10 Orders
+3657,8,542.35,6-10 Orders
+1476,7,416.61,6-10 Orders
+1753,13,840.31,Above 10 Orders
+332,13,748.83,Above 10 Orders
+3612,15,827.98,Above 10 Orders
+2285,8,319.07,6-10 Orders
+1869,11,502.18,Above 10 Orders
+438,9,504.24,6-10 Orders
+810,16,1039.43,Above 10 Orders
+3983,11,564.3,Above 10 Orders
+2380,16,1053.02,Above 10 Orders
+2109,10,579.79,6-10 Orders
+988,10,487.29,6-10 Orders
+2379,5,154.46,2-5 Orders
+3207,8,235.2,6-10 Orders
+3066,7,472.2,6-10 Orders
+783,10,528.9,6-10 Orders
+787,8,498.44,6-10 Orders
+3116,10,777.5,6-10 Orders
+1255,6,491.0,6-10 Orders
+1777,11,483.08,Above 10 Orders
+509,10,597.76,6-10 Orders
+3028,8,604.96,6-10 Orders
+2934,7,421.32,6-10 Orders
+720,14,841.22,Above 10 Orders
+3218,10,650.07,6-10 Orders
+2724,12,837.19,Above 10 Orders
+1127,9,686.24,6-10 Orders
+3154,14,663.84,Above 10 Orders
+3079,11,919.59,Above 10 Orders
+1530,9,555.49,6-10 Orders
+2192,13,1066.59,Above 10 Orders
+2269,10,675.06,6-10 Orders
+206,14,960.53,Above 10 Orders
+1468,7,398.25,6-10 Orders
+1440,10,670.22,6-10 Orders
+2368,14,779.38,Above 10 Orders
+1520,10,715.64,6-10 Orders
+205,7,502.79,6-10 Orders
+875,10,650.53,6-10 Orders
+418,12,543.16,Above 10 Orders
+2549,16,932.43,Above 10 Orders
+29,15,1169.57,Above 10 Orders
+917,13,881.12,Above 10 Orders
+1951,9,453.25,6-10 Orders
+2103,12,555.32,Above 10 Orders
+642,6,374.82,6-10 Orders
+1553,9,464.67,6-10 Orders
+2095,6,265.96,6-10 Orders
+2153,12,544.14,Above 10 Orders
+3685,2,80.36,2-5 Orders
+784,5,334.0,2-5 Orders
+1866,12,699.73,Above 10 Orders
+3101,10,584.88,6-10 Orders
+1167,12,722.91,Above 10 Orders
+1003,10,734.52,6-10 Orders
+2313,12,703.38,Above 10 Orders
+3641,7,424.61,6-10 Orders
+1004,12,630.01,Above 10 Orders
+1020,8,614.71,6-10 Orders
+89,12,906.53,Above 10 Orders
+2175,9,723.69,6-10 Orders
+2395,8,599.39,6-10 Orders
+2397,5,322.8,2-5 Orders
+3833,12,698.27,Above 10 Orders
+2163,8,754.92,6-10 Orders
+1911,9,486.85,6-10 Orders
+2641,15,946.64,Above 10 Orders
+3929,10,461.57,6-10 Orders
+182,13,726.39,Above 10 Orders
+3228,12,483.84,Above 10 Orders
+92,11,615.94,Above 10 Orders
+1017,8,397.79,6-10 Orders
+1494,12,971.42,Above 10 Orders
+156,9,532.6,6-10 Orders
+601,10,610.03,6-10 Orders
+3454,13,961.75,Above 10 Orders
+367,13,1066.21,Above 10 Orders
+1442,13,907.86,Above 10 Orders
+518,9,581.76,6-10 Orders
+435,9,515.39,6-10 Orders
+2958,12,803.61,Above 10 Orders
+2119,8,406.9,6-10 Orders
+3542,9,478.55,6-10 Orders
+1796,10,584.14,6-10 Orders
+3428,10,580.85,6-10 Orders
+836,11,590.4,Above 10 Orders
+1264,15,645.07,Above 10 Orders
+3744,12,911.42,Above 10 Orders
+70,11,499.19,Above 10 Orders
+572,16,970.92,Above 10 Orders
+2721,14,691.07,Above 10 Orders
+2990,10,630.69,6-10 Orders
+2573,9,624.97,6-10 Orders
+327,11,525.9,Above 10 Orders
+3102,13,699.07,Above 10 Orders
+3339,10,410.62,6-10 Orders
+3857,9,510.81,6-10 Orders
+541,5,411.34,2-5 Orders
+157,12,659.62,Above 10 Orders
+3157,4,260.3,2-5 Orders
+2369,10,797.62,6-10 Orders
+2201,9,477.58,6-10 Orders
+697,8,542.81,6-10 Orders
+560,11,485.47,Above 10 Orders
+3935,9,626.14,6-10 Orders
+2935,10,589.1,6-10 Orders
+445,8,466.94,6-10 Orders
+217,12,560.63,Above 10 Orders
+545,10,594.83,6-10 Orders
+1488,15,874.54,Above 10 Orders
+2146,9,493.54,6-10 Orders
+1086,9,403.33,6-10 Orders
+1075,11,819.89,Above 10 Orders
+3057,8,580.19,6-10 Orders
+2930,11,738.25,Above 10 Orders
+2335,7,345.39,6-10 Orders
+2147,10,457.32,6-10 Orders
+3483,8,344.77,6-10 Orders
+2438,10,523.68,6-10 Orders
+1438,7,370.64,6-10 Orders
+1128,7,426.38,6-10 Orders
+135,10,479.74,6-10 Orders
+2332,10,484.79,6-10 Orders
+3742,7,369.91,6-10 Orders
+3923,17,1074.18,Above 10 Orders
+2868,6,225.49,6-10 Orders
+1276,9,532.11,6-10 Orders
+2451,11,711.86,Above 10 Orders
+1957,8,499.68,6-10 Orders
+3863,7,281.91,6-10 Orders
+3486,8,331.95,6-10 Orders
+952,9,573.23,6-10 Orders
+2029,8,471.28,6-10 Orders
+2311,8,544.25,6-10 Orders
+34,8,638.17,6-10 Orders
+3273,6,505.15,6-10 Orders
+979,12,594.02,Above 10 Orders
+2702,8,570.58,6-10 Orders
+3785,4,124.19,2-5 Orders
+899,5,389.4,2-5 Orders
+237,10,484.84,6-10 Orders
+3946,11,579.2,Above 10 Orders
+3029,6,356.2,6-10 Orders
+1941,9,485.13,6-10 Orders
+1788,14,944.73,Above 10 Orders
+1858,9,510.78,6-10 Orders
+3693,7,292.58,6-10 Orders
+3904,17,1074.54,Above 10 Orders
+2733,9,387.65,6-10 Orders
+3805,7,494.37,6-10 Orders
+1646,8,627.88,6-10 Orders
+1787,10,434.39,6-10 Orders
+3959,13,618.63,Above 10 Orders
+2252,6,418.53,6-10 Orders
+2774,8,409.85,6-10 Orders
+587,23,921.27,Above 10 Orders
+3477,12,486.71,Above 10 Orders
+878,11,737.11,Above 10 Orders
+2955,13,843.87,Above 10 Orders
+3941,11,630.58,Above 10 Orders
+1754,10,651.26,6-10 Orders
+3125,9,377.73,6-10 Orders
+1946,15,1168.35,Above 10 Orders
+1592,8,457.79,6-10 Orders
+3355,10,405.76,6-10 Orders
+3372,13,734.35,Above 10 Orders
+3551,12,729.27,Above 10 Orders
+2581,12,678.42,Above 10 Orders
+2211,8,565.17,6-10 Orders
+2518,13,625.79,Above 10 Orders
+1253,11,688.35,Above 10 Orders
+2467,11,843.35,Above 10 Orders
+866,11,605.46,Above 10 Orders
+3047,11,586.88,Above 10 Orders
+897,8,279.33,6-10 Orders
+3122,12,525.49,Above 10 Orders
+3622,5,270.64,2-5 Orders
+2926,7,433.02,6-10 Orders
+1986,12,733.44,Above 10 Orders
+1924,11,651.08,Above 10 Orders
+2778,10,542.56,6-10 Orders
+2851,5,301.13,2-5 Orders
+2697,9,728.6,6-10 Orders
+2972,13,831.25,Above 10 Orders
+1607,12,883.74,Above 10 Orders
+3158,9,434.34,6-10 Orders
+2428,6,304.92,6-10 Orders
+1032,9,698.85,6-10 Orders
+213,8,503.81,6-10 Orders
+3760,5,351.5,2-5 Orders
+3152,7,475.89,6-10 Orders
+259,9,607.3,6-10 Orders
+420,12,782.05,Above 10 Orders
+2559,10,826.25,6-10 Orders
+2899,6,383.26,6-10 Orders
+2705,7,355.01,6-10 Orders
+2199,17,1213.58,Above 10 Orders
+3630,8,548.89,6-10 Orders
+1958,11,613.95,Above 10 Orders
+432,7,439.25,6-10 Orders
+1325,8,590.5,6-10 Orders
+3662,16,904.53,Above 10 Orders
+1448,12,824.92,Above 10 Orders
+1519,12,733.29,Above 10 Orders
+954,14,927.12,Above 10 Orders
+3791,14,1004.56,Above 10 Orders
+2069,16,838.58,Above 10 Orders
+1352,9,434.97,6-10 Orders
+526,11,844.97,Above 10 Orders
+2751,8,208.29,6-10 Orders
+1657,13,762.62,Above 10 Orders
+2652,7,488.66,6-10 Orders
+2928,14,739.18,Above 10 Orders
+1605,13,904.36,Above 10 Orders
+2610,10,583.75,6-10 Orders
+454,15,953.72,Above 10 Orders
+735,4,356.6,2-5 Orders
+32,6,333.96,6-10 Orders
+2007,8,648.71,6-10 Orders
+1394,13,591.73,Above 10 Orders
+3444,9,461.37,6-10 Orders
+2825,7,510.42,6-10 Orders
+2128,10,430.69,6-10 Orders
+3620,8,450.98,6-10 Orders
+999,12,870.82,Above 10 Orders
+957,13,589.03,Above 10 Orders
+1959,6,365.29,6-10 Orders
+1633,10,574.56,6-10 Orders
+2644,13,625.3,Above 10 Orders
+2622,8,408.76,6-10 Orders
+1549,11,675.49,Above 10 Orders
+2874,8,322.89,6-10 Orders
+3768,9,595.77,6-10 Orders
+3639,11,711.29,Above 10 Orders
+586,13,893.04,Above 10 Orders
+820,16,1015.09,Above 10 Orders
+107,7,344.48,6-10 Orders
+3181,13,609.73,Above 10 Orders
+2769,11,623.05,Above 10 Orders
+2530,6,401.94,6-10 Orders
+316,12,1110.3,Above 10 Orders
+2272,13,930.32,Above 10 Orders
+41,10,677.25,6-10 Orders
+3193,15,1051.48,Above 10 Orders
+1031,10,562.77,6-10 Orders
+3962,13,503.72,Above 10 Orders
+3613,12,729.16,Above 10 Orders
+3563,4,210.81,2-5 Orders
+3573,4,177.37,2-5 Orders
+690,12,693.33,Above 10 Orders
+3487,9,638.91,6-10 Orders
+30,10,473.87,6-10 Orders
+13,13,735.99,Above 10 Orders
+578,7,650.89,6-10 Orders
+3632,7,356.63,6-10 Orders
+2346,10,459.39,6-10 Orders
+1770,12,498.54,Above 10 Orders
+1756,9,432.25,6-10 Orders
+2621,7,199.21,6-10 Orders
+1873,9,335.83,6-10 Orders
+2513,9,497.41,6-10 Orders
+2797,15,965.62,Above 10 Orders
+1085,7,303.23,6-10 Orders
+2421,6,487.95,6-10 Orders
+1969,7,370.08,6-10 Orders
+1173,9,336.9,6-10 Orders
+2136,9,521.46,6-10 Orders
+73,12,950.17,Above 10 Orders
+683,13,712.13,Above 10 Orders
+3261,11,675.99,Above 10 Orders
+856,10,598.18,6-10 Orders
+1259,8,358.65,6-10 Orders
+3343,7,198.34,6-10 Orders
+3739,6,363.05,6-10 Orders
+3855,8,635.58,6-10 Orders
+3834,9,485.16,6-10 Orders
+1219,15,890.48,Above 10 Orders
+1539,12,534.04,Above 10 Orders
+3948,6,367.6,6-10 Orders
+3392,5,289.94,2-5 Orders
+356,11,637.84,Above 10 Orders
+2373,14,712.36,Above 10 Orders
+1388,9,735.31,6-10 Orders
+2032,7,454.07,6-10 Orders
+19,7,520.88,6-10 Orders
+3976,14,786.01,Above 10 Orders
+3197,10,539.42,6-10 Orders
+3528,8,352.41,6-10 Orders
+547,11,726.98,Above 10 Orders
+421,15,918.04,Above 10 Orders
+2961,14,1273.1,Above 10 Orders
+1214,6,364.56,6-10 Orders
+3480,7,279.8,6-10 Orders
+2222,8,577.39,6-10 Orders
+425,8,385.17,6-10 Orders
+750,9,453.53,6-10 Orders
+234,9,490.79,6-10 Orders
+1441,9,479.92,6-10 Orders
+397,6,379.32,6-10 Orders
+192,17,826.76,Above 10 Orders
+1521,7,287.55,6-10 Orders
+508,13,544.96,Above 10 Orders
+2322,5,219.08,2-5 Orders
+3275,9,569.6,6-10 Orders
+1218,13,632.58,Above 10 Orders
+1387,5,331.01,2-5 Orders
+3105,8,542.19,6-10 Orders
+2111,14,520.44,Above 10 Orders
+1200,11,677.73,Above 10 Orders
+626,18,1255.42,Above 10 Orders
+2984,6,330.88,6-10 Orders
+2617,12,649.86,Above 10 Orders
+884,7,482.46,6-10 Orders
+3341,10,951.72,6-10 Orders
+216,7,356.94,6-10 Orders
+3271,6,216.58,6-10 Orders
+246,14,561.53,Above 10 Orders
+3914,9,559.64,6-10 Orders
+1093,6,363.74,6-10 Orders
+3727,12,638.11,Above 10 Orders
+1745,13,917.25,Above 10 Orders
+3318,12,853.2,Above 10 Orders
+20,10,556.34,6-10 Orders
+2284,7,505.01,6-10 Orders
+2747,9,635.27,6-10 Orders
+2785,9,427.04,6-10 Orders
+223,11,731.64,Above 10 Orders
+2526,18,1354.64,Above 10 Orders
+1039,13,643.15,Above 10 Orders
+163,11,709.27,Above 10 Orders
+2290,5,319.07,2-5 Orders
+777,15,820.05,Above 10 Orders
+239,12,788.87,Above 10 Orders
+1734,11,696.59,Above 10 Orders
+2525,10,765.33,6-10 Orders
+3111,7,195.07,6-10 Orders
+2038,6,225.01,6-10 Orders
+3192,14,746.65,Above 10 Orders
+3627,9,536.83,6-10 Orders
+1472,10,616.37,6-10 Orders
+379,11,655.82,Above 10 Orders
+10,12,855.65,Above 10 Orders
+733,12,662.13,Above 10 Orders
+374,15,996.11,Above 10 Orders
+334,8,454.07,6-10 Orders
+2876,12,694.8,Above 10 Orders
+2248,10,725.61,6-10 Orders
+9,11,529.7,Above 10 Orders
+274,9,545.86,6-10 Orders
+2400,13,1000.09,Above 10 Orders
+287,11,672.99,Above 10 Orders
+141,11,583.58,Above 10 Orders
+1071,15,1024.72,Above 10 Orders
+825,16,1171.33,Above 10 Orders
+2959,9,548.82,6-10 Orders
+1582,13,872.08,Above 10 Orders
+2195,10,558.16,6-10 Orders
+2214,9,462.55,6-10 Orders
+1138,11,351.88,Above 10 Orders
+2079,13,745.43,Above 10 Orders
+244,10,438.61,6-10 Orders
+3604,6,274.0,6-10 Orders
+3835,12,718.25,Above 10 Orders
+1226,14,927.39,Above 10 Orders
+732,4,260.44,2-5 Orders
+2279,9,470.09,6-10 Orders
+1315,12,810.19,Above 10 Orders
+2639,9,391.06,6-10 Orders
+1998,13,681.64,Above 10 Orders
+744,14,698.09,Above 10 Orders
+270,4,175.24,2-5 Orders
+194,17,960.76,Above 10 Orders
+2166,10,711.41,6-10 Orders
+3344,7,494.52,6-10 Orders
+3095,16,905.27,Above 10 Orders
+27,12,748.44,Above 10 Orders
+3837,8,573.13,6-10 Orders
+150,9,561.11,6-10 Orders
+2114,10,804.28,6-10 Orders
+3629,12,842.4,Above 10 Orders
+1647,6,389.19,6-10 Orders
+525,8,482.21,6-10 Orders
+2324,9,461.48,6-10 Orders
+2544,5,397.16,2-5 Orders
+1484,12,579.47,Above 10 Orders
+1058,12,511.28,Above 10 Orders
+2033,10,663.06,6-10 Orders
+3309,9,590.69,6-10 Orders
+3054,8,456.25,6-10 Orders
+464,7,416.65,6-10 Orders
+2137,10,631.1,6-10 Orders
+3795,8,640.15,6-10 Orders
+1798,6,345.73,6-10 Orders
+3058,10,515.08,6-10 Orders
+3719,12,610.45,Above 10 Orders
+1772,10,442.72,6-10 Orders
+1452,11,598.19,Above 10 Orders
+3367,10,527.85,6-10 Orders
+3738,10,504.04,6-10 Orders
+3582,9,508.52,6-10 Orders
+1478,13,720.81,Above 10 Orders
+4000,13,596.49,Above 10 Orders
+686,10,398.46,6-10 Orders
+996,12,806.23,Above 10 Orders
+3175,9,697.38,6-10 Orders
+743,8,326.29,6-10 Orders
+3971,8,523.28,6-10 Orders
+3701,10,452.59,6-10 Orders
+666,8,397.9,6-10 Orders
+215,12,818.62,Above 10 Orders
+2800,10,583.01,6-10 Orders
+1385,8,633.99,6-10 Orders
+1334,8,304.91,6-10 Orders
+1962,9,335.03,6-10 Orders
+984,13,958.58,Above 10 Orders
+901,4,349.06,2-5 Orders
+1644,15,942.83,Above 10 Orders
+293,14,715.39,Above 10 Orders
+408,8,514.28,6-10 Orders
+352,9,476.68,6-10 Orders
+2459,11,780.47,Above 10 Orders
+1677,6,283.37,6-10 Orders
+3109,14,839.62,Above 10 Orders
+970,14,1023.3,Above 10 Orders
+3801,15,1351.1,Above 10 Orders
+943,4,102.95,2-5 Orders
+1618,10,570.96,6-10 Orders
+2504,8,454.31,6-10 Orders
+2170,7,601.43,6-10 Orders
+3877,9,517.47,6-10 Orders
+3995,12,545.98,Above 10 Orders
+1115,11,771.53,Above 10 Orders
+3299,10,432.79,6-10 Orders
+1943,11,886.57,Above 10 Orders
+821,6,245.83,6-10 Orders
+1985,14,851.83,Above 10 Orders
+2915,11,715.28,Above 10 Orders
+361,12,824.54,Above 10 Orders
+1867,12,810.55,Above 10 Orders
+1098,11,973.87,Above 10 Orders
+1114,8,596.86,6-10 Orders
+2844,12,936.64,Above 10 Orders
+2030,9,401.9,6-10 Orders
+677,10,474.22,6-10 Orders
+3749,9,426.98,6-10 Orders
+1328,13,645.68,Above 10 Orders
+1410,7,420.06,6-10 Orders
+1762,8,338.19,6-10 Orders
+3931,15,867.16,Above 10 Orders
+1820,6,267.85,6-10 Orders
+2658,8,422.74,6-10 Orders
+3550,12,649.44,Above 10 Orders
+3898,7,521.54,6-10 Orders
+3982,7,453.09,6-10 Orders
+1533,10,566.13,6-10 Orders
+2408,10,534.51,6-10 Orders
+2366,9,796.4,6-10 Orders
+1887,10,564.23,6-10 Orders
+3162,8,340.41,6-10 Orders
+2503,8,311.08,6-10 Orders
+712,15,968.47,Above 10 Orders
+717,10,619.31,6-10 Orders
+2908,10,547.03,6-10 Orders
+50,8,679.04,6-10 Orders
+3858,9,535.33,6-10 Orders
+2045,11,491.88,Above 10 Orders
+423,11,991.27,Above 10 Orders
+2316,11,501.72,Above 10 Orders
+873,7,292.55,6-10 Orders
+3404,10,736.89,6-10 Orders
+1205,9,566.96,6-10 Orders
+3168,8,488.07,6-10 Orders
+3525,9,411.8,6-10 Orders
+2770,11,623.33,Above 10 Orders
+953,9,597.01,6-10 Orders
+2547,6,309.77,6-10 Orders
+1840,10,649.98,6-10 Orders
+779,11,866.25,Above 10 Orders
+245,10,561.58,6-10 Orders
+52,9,522.81,6-10 Orders
+958,9,560.19,6-10 Orders
+709,10,819.48,6-10 Orders
+1265,8,657.46,6-10 Orders
+491,8,514.97,6-10 Orders
+2718,10,710.11,6-10 Orders
+1945,5,224.67,2-5 Orders
+890,12,642.2,Above 10 Orders
+2317,10,476.47,6-10 Orders
+2325,6,135.85,6-10 Orders
+3492,12,644.16,Above 10 Orders
+3164,8,433.03,6-10 Orders
+3535,15,751.16,Above 10 Orders
+982,7,356.66,6-10 Orders
+139,10,554.01,6-10 Orders
+843,7,373.6,6-10 Orders
+3179,12,661.05,Above 10 Orders
+228,14,667.91,Above 10 Orders
+564,8,636.7,6-10 Orders
+1687,10,910.12,6-10 Orders
+2985,9,430.06,6-10 Orders
+3156,9,379.47,6-10 Orders
+1254,10,466.25,6-10 Orders
+1386,11,661.11,Above 10 Orders
+495,13,763.07,Above 10 Orders
+3963,10,499.72,6-10 Orders
+3724,17,931.12,Above 10 Orders
+1955,14,985.75,Above 10 Orders
+3345,7,503.05,6-10 Orders
+926,14,553.77,Above 10 Orders
+2857,7,436.98,6-10 Orders
+3413,12,326.5,Above 10 Orders
+3756,6,366.5,6-10 Orders
+3402,7,496.89,6-10 Orders
+2933,9,379.17,6-10 Orders
+3532,7,594.34,6-10 Orders
+1538,11,907.22,Above 10 Orders
+3558,9,620.36,6-10 Orders
+1190,9,565.42,6-10 Orders
+695,10,772.99,6-10 Orders
+2495,11,427.87,Above 10 Orders
+162,8,402.77,6-10 Orders
+1070,9,499.31,6-10 Orders
+983,9,601.87,6-10 Orders
+1578,12,764.54,Above 10 Orders
+650,10,662.34,6-10 Orders
+1283,7,355.05,6-10 Orders
+796,8,551.75,6-10 Orders
+3376,10,495.01,6-10 Orders
+2162,10,447.85,6-10 Orders
+1542,10,555.45,6-10 Orders
+1275,9,431.68,6-10 Orders
+61,10,468.47,6-10 Orders
+2140,11,457.23,Above 10 Orders
+3812,10,756.12,6-10 Orders
+1028,8,518.46,6-10 Orders
+3399,11,757.8,Above 10 Orders
+568,6,503.19,6-10 Orders
+3086,10,482.15,6-10 Orders
+2448,5,395.37,2-5 Orders
+2411,4,161.18,2-5 Orders
+75,12,786.31,Above 10 Orders
+3909,12,728.4,Above 10 Orders
+1514,18,1121.46,Above 10 Orders
+3015,3,254.34,2-5 Orders
+3214,12,793.36,Above 10 Orders
+389,8,375.99,6-10 Orders
+1769,15,898.34,Above 10 Orders
+3080,16,877.06,Above 10 Orders
+133,12,652.04,Above 10 Orders
+23,10,579.66,6-10 Orders
+504,13,1078.05,Above 10 Orders
+1515,12,669.3,Above 10 Orders
+3964,11,567.05,Above 10 Orders
+1021,15,1072.29,Above 10 Orders
+514,14,704.13,Above 10 Orders
+320,4,141.43,2-5 Orders
+1074,10,710.35,6-10 Orders
+2707,11,463.58,Above 10 Orders
+3967,11,698.93,Above 10 Orders
+1014,21,1279.85,Above 10 Orders
+3123,7,494.14,6-10 Orders
+2247,7,347.77,6-10 Orders
+3706,7,414.72,6-10 Orders
+3978,16,1012.16,Above 10 Orders
+2080,7,380.54,6-10 Orders
+573,5,173.19,2-5 Orders
+2280,6,315.48,6-10 Orders
+1651,8,334.68,6-10 Orders
+3895,12,708.29,Above 10 Orders
+924,7,767.76,6-10 Orders
+171,7,394.0,6-10 Orders
+3325,13,738.5,Above 10 Orders
+713,10,608.31,6-10 Orders
+2028,7,251.66,6-10 Orders
+3053,11,550.96,Above 10 Orders
+2600,9,555.39,6-10 Orders
+2902,12,560.01,Above 10 Orders
+243,10,261.82,6-10 Orders
+3881,10,359.69,6-10 Orders
+3564,15,1085.9,Above 10 Orders
+2454,8,579.54,6-10 Orders
+2022,13,548.32,Above 10 Orders
+1311,13,752.04,Above 10 Orders
+898,6,286.77,6-10 Orders
+2094,6,390.95,6-10 Orders
+2071,9,565.91,6-10 Orders
+1145,11,675.29,Above 10 Orders
+2002,13,796.96,Above 10 Orders
+1081,11,840.0,Above 10 Orders
+285,8,567.33,6-10 Orders
+2918,10,716.3,6-10 Orders
+3985,10,982.11,6-10 Orders
+3571,13,829.77,Above 10 Orders
+2710,16,1209.46,Above 10 Orders
+3417,11,895.07,Above 10 Orders
+3027,14,950.58,Above 10 Orders
+3145,4,236.14,2-5 Orders
+256,6,194.25,6-10 Orders
+707,12,614.89,Above 10 Orders
+3072,9,539.46,6-10 Orders
+2949,7,372.01,6-10 Orders
+2615,16,933.42,Above 10 Orders
+2158,10,651.04,6-10 Orders
+1942,11,855.44,Above 10 Orders
+2422,7,280.78,6-10 Orders
+747,11,513.48,Above 10 Orders
+1531,16,796.69,Above 10 Orders
+2667,11,675.81,Above 10 Orders
+3442,8,692.8,6-10 Orders
+3249,11,816.78,Above 10 Orders
+561,9,689.83,6-10 Orders
+1925,12,614.38,Above 10 Orders
+1424,13,656.19,Above 10 Orders
+277,9,241.88,6-10 Orders
+2315,6,332.11,6-10 Orders
+3671,9,648.04,6-10 Orders
+1084,5,432.02,2-5 Orders
+399,15,762.2,Above 10 Orders
+2364,9,698.48,6-10 Orders
+1257,9,434.09,6-10 Orders
+58,10,390.33,6-10 Orders
+2231,9,539.68,6-10 Orders
+1483,11,748.75,Above 10 Orders
+3349,14,585.38,Above 10 Orders
+2823,11,502.06,Above 10 Orders
+2681,18,995.69,Above 10 Orders
+3609,8,598.42,6-10 Orders
+1661,5,488.31,2-5 Orders
+1356,8,599.62,6-10 Orders
+235,9,509.86,6-10 Orders
+144,19,1607.61,Above 10 Orders
+1573,10,517.17,6-10 Orders
+3907,7,436.92,6-10 Orders
+2479,8,593.02,6-10 Orders
+2897,11,605.73,Above 10 Orders
+1972,9,481.24,6-10 Orders
+3250,13,711.28,Above 10 Orders
+3408,11,561.32,Above 10 Orders
+2490,12,549.31,Above 10 Orders
+3301,14,695.76,Above 10 Orders
+1045,9,675.97,6-10 Orders
+3393,10,656.21,6-10 Orders
+1811,12,623.34,Above 10 Orders
+1040,12,750.82,Above 10 Orders
+1594,12,687.41,Above 10 Orders
+315,11,736.21,Above 10 Orders
+2241,12,903.48,Above 10 Orders
+3067,8,543.83,6-10 Orders
+2560,8,546.28,6-10 Orders
+2271,10,812.97,6-10 Orders
+1731,8,325.93,6-10 Orders
+3019,9,537.49,6-10 Orders
+2833,12,744.05,Above 10 Orders
+3820,7,497.85,6-10 Orders
+942,6,616.01,6-10 Orders
+2282,11,800.81,Above 10 Orders
+1097,10,473.13,6-10 Orders
+2389,4,311.69,2-5 Orders
+1693,12,595.65,Above 10 Orders
+3813,11,804.11,Above 10 Orders
+2021,12,807.46,Above 10 Orders
+1953,8,334.4,6-10 Orders
+2237,10,942.94,6-10 Orders
+2436,13,800.09,Above 10 Orders
+2859,5,316.5,2-5 Orders
+2310,10,370.41,6-10 Orders
+3649,6,271.32,6-10 Orders
+880,12,684.93,Above 10 Orders
+3358,10,465.34,6-10 Orders
+1819,8,495.16,6-10 Orders
+209,13,857.95,Above 10 Orders
+3001,10,466.82,6-10 Orders
+2121,11,618.67,Above 10 Orders
+1216,16,665.75,Above 10 Orders
+3716,11,755.24,Above 10 Orders
+1191,17,961.55,Above 10 Orders
+3843,8,380.31,6-10 Orders
+2406,13,1044.26,Above 10 Orders
+674,11,653.35,Above 10 Orders
+2750,9,425.18,6-10 Orders
+1131,10,744.2,6-10 Orders
+1455,15,1002.06,Above 10 Orders
+1489,11,560.6,Above 10 Orders
+79,9,462.94,6-10 Orders
+864,11,510.85,Above 10 Orders
+3939,2,112.91,2-5 Orders
+1763,11,791.59,Above 10 Orders
+1522,20,1300.65,Above 10 Orders
+1720,7,365.72,6-10 Orders
+1923,9,431.21,6-10 Orders
+1655,8,416.76,6-10 Orders
+2157,8,495.35,6-10 Orders
+2112,5,213.41,2-5 Orders
+2386,8,573.89,6-10 Orders
+654,9,591.5,6-10 Orders
+3350,13,723.12,Above 10 Orders
+1007,13,800.38,Above 10 Orders
+1220,14,915.22,Above 10 Orders
+603,5,177.58,2-5 Orders
+819,9,386.18,6-10 Orders
+1510,9,636.51,6-10 Orders
+3452,8,393.86,6-10 Orders
+238,14,825.98,Above 10 Orders
+3861,17,1157.58,Above 10 Orders
+2925,10,816.77,6-10 Orders
+2708,12,677.26,Above 10 Orders
+2058,15,1127.97,Above 10 Orders
+3472,8,663.23,6-10 Orders
+2607,8,404.78,6-10 Orders
+204,8,694.25,6-10 Orders
+3178,5,252.16,2-5 Orders
+2296,10,390.63,6-10 Orders
+3503,6,389.26,6-10 Orders
+1749,9,550.7,6-10 Orders
+2923,15,563.61,Above 10 Orders
+1810,7,255.13,6-10 Orders
+3876,10,548.13,6-10 Orders
+2692,15,966.38,Above 10 Orders
+1905,7,426.84,6-10 Orders
+1683,14,866.69,Above 10 Orders
+3006,9,496.37,6-10 Orders
+2057,10,615.57,6-10 Orders
+3103,7,452.53,6-10 Orders
+2242,11,893.31,Above 10 Orders
+2257,8,660.72,6-10 Orders
+1227,10,562.23,6-10 Orders
+562,7,368.7,6-10 Orders
+539,9,626.64,6-10 Orders
+2728,12,635.98,Above 10 Orders
+2179,6,530.97,6-10 Orders
+2425,9,708.87,6-10 Orders
+1571,7,331.85,6-10 Orders
+3390,8,392.61,6-10 Orders
+2450,7,357.53,6-10 Orders
+3847,10,493.86,6-10 Orders
+2603,13,904.44,Above 10 Orders
+656,8,473.81,6-10 Orders
+143,14,669.34,Above 10 Orders
+3347,12,633.91,Above 10 Orders
+3717,11,642.34,Above 10 Orders
+497,9,414.59,6-10 Orders
+1016,6,460.6,6-10 Orders
+2277,9,580.85,6-10 Orders
+236,15,689.99,Above 10 Orders
+3709,11,740.69,Above 10 Orders
+980,8,418.71,6-10 Orders
+1954,7,453.87,6-10 Orders
+1395,8,464.53,6-10 Orders
+1367,8,460.2,6-10 Orders
+3501,9,546.63,6-10 Orders
+2092,7,429.42,6-10 Orders
+252,10,661.26,6-10 Orders
+2305,11,737.6,Above 10 Orders
+2855,14,699.21,Above 10 Orders
+1287,8,483.47,6-10 Orders
+3766,11,739.03,Above 10 Orders
+295,11,690.64,Above 10 Orders
+1362,15,910.88,Above 10 Orders
+3675,10,477.64,6-10 Orders
+3191,5,220.86,2-5 Orders
+380,8,516.49,6-10 Orders
+2301,8,411.29,6-10 Orders
+3465,9,605.89,6-10 Orders
+1466,11,637.58,Above 10 Orders
+816,10,605.9,6-10 Orders
+3008,4,190.24,2-5 Orders
+1088,8,628.34,6-10 Orders
+450,8,586.47,6-10 Orders
+2715,11,587.9,Above 10 Orders
+3456,9,761.9,6-10 Orders
+1463,10,407.86,6-10 Orders
+1804,10,777.34,6-10 Orders
+2843,14,738.97,Above 10 Orders
+723,13,654.35,Above 10 Orders
+2134,10,462.28,6-10 Orders
+2416,8,460.41,6-10 Orders
+1333,4,401.2,2-5 Orders
+2872,13,850.23,Above 10 Orders
+2197,8,428.59,6-10 Orders
+502,7,424.41,6-10 Orders
+1370,8,518.18,6-10 Orders
+571,9,382.19,6-10 Orders
+1717,14,958.61,Above 10 Orders
+2100,9,661.11,6-10 Orders
+2031,12,617.86,Above 10 Orders
+1625,15,831.53,Above 10 Orders
+3707,15,791.15,Above 10 Orders
+2771,13,1055.33,Above 10 Orders
+1345,5,523.52,2-5 Orders
+1926,12,835.81,Above 10 Orders
+1837,10,564.15,6-10 Orders
+929,15,814.82,Above 10 Orders
+1358,9,606.0,6-10 Orders
+2291,15,1151.56,Above 10 Orders
+406,5,258.29,2-5 Orders
+2886,9,375.38,6-10 Orders
+2292,10,463.8,6-10 Orders
+3665,7,402.83,6-10 Orders
+1497,7,563.4,6-10 Orders
+620,10,700.86,6-10 Orders
+978,8,452.9,6-10 Orders
+2999,10,677.5,6-10 Orders
+365,10,543.38,6-10 Orders
+883,12,548.1,Above 10 Orders
+1558,9,476.0,6-10 Orders
+3,8,476.54,6-10 Orders
+1184,11,544.73,Above 10 Orders
+1699,12,766.55,Above 10 Orders
+3559,16,771.9,Above 10 Orders
+2265,16,790.36,Above 10 Orders
+1614,8,496.92,6-10 Orders
+2660,5,219.14,2-5 Orders
+2062,7,334.68,6-10 Orders
+1471,12,1061.46,Above 10 Orders
+1505,12,791.32,Above 10 Orders
+3702,9,662.79,6-10 Orders
+1124,6,393.94,6-10 Orders
+2595,10,428.35,6-10 Orders
+854,11,928.04,Above 10 Orders
+3568,9,580.86,6-10 Orders
+1378,8,416.86,6-10 Orders
+3266,17,768.83,Above 10 Orders
+3464,9,358.36,6-10 Orders
+1551,8,455.2,6-10 Orders
+3107,13,1012.84,Above 10 Orders
+249,6,406.31,6-10 Orders
+2805,6,400.81,6-10 Orders
+2187,13,742.79,Above 10 Orders
+3740,8,421.79,6-10 Orders
+1789,4,246.7,2-5 Orders
+2110,10,524.63,6-10 Orders
+1892,17,1039.74,Above 10 Orders
+2553,11,545.64,Above 10 Orders
+3403,10,508.95,6-10 Orders
+335,9,569.64,6-10 Orders
+37,9,581.4,6-10 Orders
+661,12,846.8,Above 10 Orders
+288,11,653.65,Above 10 Orders
+2507,10,665.85,6-10 Orders
+2176,11,656.82,Above 10 Orders
+3246,12,970.93,Above 10 Orders
+2870,13,1026.29,Above 10 Orders
+1886,9,595.93,6-10 Orders
+741,10,789.15,6-10 Orders
+1782,12,660.15,Above 10 Orders
+2810,15,891.26,Above 10 Orders
+1316,14,815.47,Above 10 Orders
+1802,14,686.6,Above 10 Orders
+486,10,714.8,6-10 Orders
+928,4,169.98,2-5 Orders
+201,10,563.38,6-10 Orders
+415,9,539.81,6-10 Orders
+388,13,664.21,Above 10 Orders
+1433,14,949.76,Above 10 Orders
+934,14,796.67,Above 10 Orders
+2300,10,484.26,6-10 Orders
+1099,12,613.46,Above 10 Orders
+3845,6,475.34,6-10 Orders
+3681,11,813.05,Above 10 Orders
+3061,13,936.43,Above 10 Orders
+2244,12,818.16,Above 10 Orders
+1142,15,683.13,Above 10 Orders
+1705,16,1118.46,Above 10 Orders
+1198,6,238.27,6-10 Orders
+3903,11,866.18,Above 10 Orders
+2814,11,585.57,Above 10 Orders
+499,6,290.43,6-10 Orders
+241,5,349.55,2-5 Orders
+472,13,953.39,Above 10 Orders
+2321,11,617.84,Above 10 Orders
+1013,8,536.42,6-10 Orders
+1453,7,484.23,6-10 Orders
+2536,13,668.41,Above 10 Orders
+2808,6,385.35,6-10 Orders
+3226,8,602.95,6-10 Orders
+3287,9,437.08,6-10 Orders
+1564,8,755.06,6-10 Orders
+1591,7,477.8,6-10 Orders
+2083,9,484.9,6-10 Orders
+2635,10,546.54,6-10 Orders
+1446,8,673.9,6-10 Orders
+3886,11,569.52,Above 10 Orders
+692,10,860.32,6-10 Orders
+1838,12,1131.7,Above 10 Orders
+221,6,473.38,6-10 Orders
+3599,12,864.24,Above 10 Orders
+1297,10,992.75,6-10 Orders
+3044,10,501.55,6-10 Orders
+1123,13,792.86,Above 10 Orders
+2818,8,385.9,6-10 Orders
+3672,8,644.82,6-10 Orders
+319,6,346.57,6-10 Orders
+1817,15,880.28,Above 10 Orders
+3902,11,685.27,Above 10 Orders
+551,8,604.02,6-10 Orders
+2609,13,616.23,Above 10 Orders
+909,9,362.17,6-10 Orders
+1331,8,423.75,6-10 Orders
+3278,4,191.34,2-5 Orders
+1467,11,340.45,Above 10 Orders
+1780,11,678.49,Above 10 Orders
+2971,8,326.08,6-10 Orders
+1826,14,634.56,Above 10 Orders
+2836,13,896.41,Above 10 Orders
+527,11,768.76,Above 10 Orders
+3409,11,669.58,Above 10 Orders
+2226,12,1071.84,Above 10 Orders
+1162,9,739.66,6-10 Orders
+2963,7,486.91,6-10 Orders
+72,12,835.73,Above 10 Orders
+3570,5,424.71,2-5 Orders
+542,7,690.71,6-10 Orders
+1938,8,268.67,6-10 Orders
+21,9,465.36,6-10 Orders
+1365,11,678.32,Above 10 Orders
+1872,10,688.98,6-10 Orders
+3932,7,438.77,6-10 Orders
+1000,13,969.25,Above 10 Orders
+2299,25,1368.19,Above 10 Orders
+113,17,988.37,Above 10 Orders
+2739,15,875.21,Above 10 Orders
+3051,11,577.67,Above 10 Orders
+808,10,582.12,6-10 Orders
+1747,10,822.55,6-10 Orders
+3713,11,657.75,Above 10 Orders
+1697,11,696.7,Above 10 Orders
+2334,9,555.3,6-10 Orders
+1308,7,464.15,6-10 Orders
+2683,5,216.3,2-5 Orders
+694,12,706.0,Above 10 Orders
+3562,8,438.61,6-10 Orders
+3300,4,285.28,2-5 Orders
+1666,13,582.22,Above 10 Orders
+1436,7,342.66,6-10 Orders
+2276,7,430.87,6-10 Orders
+1915,6,441.96,6-10 Orders
+330,13,668.19,Above 10 Orders
+2262,9,719.8,6-10 Orders
+372,10,512.76,6-10 Orders
+739,8,608.32,6-10 Orders
+946,10,369.08,6-10 Orders
+2712,5,232.26,2-5 Orders
+1918,10,539.38,6-10 Orders
+2545,7,430.16,6-10 Orders
+863,15,860.54,Above 10 Orders
+540,5,399.72,2-5 Orders
+2630,12,803.82,Above 10 Orders
+1875,9,483.57,6-10 Orders
+2093,7,370.28,6-10 Orders
+3104,5,344.9,2-5 Orders
+2634,12,660.0,Above 10 Orders
+1154,9,752.31,6-10 Orders
+2889,13,688.65,Above 10 Orders
+2342,12,532.37,Above 10 Orders
+3603,11,719.86,Above 10 Orders
+1470,11,697.88,Above 10 Orders
+3167,9,613.61,6-10 Orders
+3233,12,666.74,Above 10 Orders
+2302,7,379.39,6-10 Orders
+2286,5,490.78,2-5 Orders
+610,10,564.1,6-10 Orders
+1073,10,644.54,6-10 Orders
+132,4,272.11,2-5 Orders
+2360,11,715.48,Above 10 Orders
+1454,4,378.76,2-5 Orders
+1932,12,625.28,Above 10 Orders
+3420,10,604.85,6-10 Orders
+3623,9,677.78,6-10 Orders
+1709,5,178.28,2-5 Orders
+3381,7,518.98,6-10 Orders
+2336,9,805.75,6-10 Orders
+1560,10,522.76,6-10 Orders
+3624,5,364.31,2-5 Orders
+2191,10,698.49,6-10 Orders
+1338,10,451.17,6-10 Orders
+3794,8,428.58,6-10 Orders
+1313,10,508.43,6-10 Orders
+3473,8,344.66,6-10 Orders
+2217,11,679.35,Above 10 Orders
+2232,5,205.34,2-5 Orders
+3598,9,645.8,6-10 Orders
+2909,11,683.57,Above 10 Orders
+1041,8,467.89,6-10 Orders
+548,7,364.51,6-10 Orders
+3618,9,611.64,6-10 Orders
+3113,9,532.23,6-10 Orders
+3578,13,758.59,Above 10 Orders
+2532,12,825.19,Above 10 Orders
+3283,10,662.58,6-10 Orders
+1146,6,354.29,6-10 Orders
+570,11,663.77,Above 10 Orders
+3779,10,517.13,6-10 Orders
+2230,6,384.92,6-10 Orders
+3584,4,114.16,2-5 Orders
+1577,7,425.59,6-10 Orders
+3212,6,460.21,6-10 Orders
+948,9,510.88,6-10 Orders
+3366,6,396.0,6-10 Orders
+1005,8,563.22,6-10 Orders
+1662,10,632.06,6-10 Orders
+2996,8,365.74,6-10 Orders
+896,8,544.52,6-10 Orders
+667,8,380.99,6-10 Orders
+2463,5,243.43,2-5 Orders
+3778,10,662.51,6-10 Orders
+1771,3,205.62,2-5 Orders
+1783,8,446.46,6-10 Orders
+3912,12,725.71,Above 10 Orders
+567,13,761.83,Above 10 Orders
+1809,10,542.38,6-10 Orders
+3952,16,750.4,Above 10 Orders
+1692,11,525.85,Above 10 Orders
+2173,13,1250.21,Above 10 Orders
+2160,16,685.21,Above 10 Orders
+3313,7,527.16,6-10 Orders
+1049,5,215.33,2-5 Orders
+511,8,433.35,6-10 Orders
+3572,6,157.74,6-10 Orders
+456,14,771.31,Above 10 Orders
+3828,10,559.21,6-10 Orders
+326,13,822.44,Above 10 Orders
+2943,9,568.4,6-10 Orders
+3566,5,382.24,2-5 Orders
+3553,9,468.18,6-10 Orders
+2764,11,538.8,Above 10 Orders
+3196,15,765.57,Above 10 Orders
+2016,12,783.67,Above 10 Orders
+2945,8,419.79,6-10 Orders
+682,12,707.77,Above 10 Orders
+3114,13,875.88,Above 10 Orders
+1622,13,894.62,Above 10 Orders
+3129,12,667.88,Above 10 Orders
+3977,9,469.15,6-10 Orders
+2488,14,967.89,Above 10 Orders
+731,13,845.7,Above 10 Orders
+3073,7,466.7,6-10 Orders
+1706,7,400.48,6-10 Orders
+3999,12,518.0,Above 10 Orders
+3120,11,774.64,Above 10 Orders
+1843,7,357.36,6-10 Orders
+3594,10,588.96,6-10 Orders
+3595,6,400.82,6-10 Orders
+3098,6,466.79,6-10 Orders
+1752,11,476.39,Above 10 Orders
+500,10,707.46,6-10 Orders
+3237,7,380.07,6-10 Orders
+1648,7,331.26,6-10 Orders
+3143,13,477.52,Above 10 Orders
+2890,15,929.15,Above 10 Orders
+2643,12,832.04,Above 10 Orders
+1583,6,603.09,6-10 Orders
+1808,10,582.93,6-10 Orders
+2050,9,453.77,6-10 Orders
+3516,11,586.39,Above 10 Orders
+575,7,442.12,6-10 Orders
+1062,6,299.73,6-10 Orders
+2471,10,700.27,6-10 Orders
+1196,14,1039.82,Above 10 Orders
+3880,9,458.65,6-10 Orders
+38,15,926.95,Above 10 Orders
+1397,10,668.32,6-10 Orders
+1775,9,640.38,6-10 Orders
+3033,15,844.76,Above 10 Orders
+891,11,447.15,Above 10 Orders
+2704,7,421.58,6-10 Orders
+3494,12,492.33,Above 10 Orders
+2809,8,672.42,6-10 Orders
+3555,13,904.62,Above 10 Orders
+1835,11,510.15,Above 10 Orders
+1746,12,715.23,Above 10 Orders
+1609,8,601.22,6-10 Orders
+3669,7,434.6,6-10 Orders
+188,10,581.1,6-10 Orders
+1364,10,531.69,6-10 Orders
+2541,7,445.63,6-10 Orders
+3182,4,310.42,2-5 Orders
+1277,9,424.47,6-10 Orders
+2727,4,178.86,2-5 Orders
+2254,7,349.68,6-10 Orders
+1256,9,386.23,6-10 Orders
+1950,8,502.74,6-10 Orders
+708,9,689.01,6-10 Orders
+3943,6,284.71,6-10 Orders
+3504,15,1077.12,Above 10 Orders
+1764,13,765.08,Above 10 Orders
+939,8,436.79,6-10 Orders
+153,12,834.6,Above 10 Orders
+2952,3,139.34,2-5 Orders
+187,6,347.11,6-10 Orders
+3873,11,447.01,Above 10 Orders
+529,10,686.27,6-10 Orders
+800,10,571.75,6-10 Orders
+3989,11,834.71,Above 10 Orders
+2060,7,305.51,6-10 Orders
+2663,5,249.72,2-5 Orders
+2223,6,255.63,6-10 Orders
+1445,9,366.21,6-10 Orders
+402,11,413.03,Above 10 Orders
+1996,7,446.02,6-10 Orders
+762,9,493.52,6-10 Orders
+3327,6,397.81,6-10 Orders
+1737,6,348.23,6-10 Orders
+1034,6,334.82,6-10 Orders
+3844,9,422.51,6-10 Orders
+1610,7,418.0,6-10 Orders
+2694,5,372.52,2-5 Orders
+3085,10,599.78,6-10 Orders
+331,6,262.42,6-10 Orders
+3291,8,466.14,6-10 Orders
+208,8,327.98,6-10 Orders
+649,9,540.85,6-10 Orders
+2264,8,534.24,6-10 Orders
+1902,6,369.74,6-10 Orders
+3221,10,423.0,6-10 Orders
+3531,8,465.88,6-10 Orders
+3659,12,800.21,Above 10 Orders
+2828,7,542.49,6-10 Orders
+278,12,486.55,Above 10 Orders
+3708,15,967.1,Above 10 Orders
+329,12,672.77,Above 10 Orders
+161,10,747.61,6-10 Orders
+2898,4,116.43,2-5 Orders
+1324,11,789.14,Above 10 Orders
+3244,16,924.78,Above 10 Orders
+793,8,371.11,6-10 Orders
+2900,9,578.14,6-10 Orders
+2508,13,678.25,Above 10 Orders
+344,6,286.03,6-10 Orders
+1209,11,629.17,Above 10 Orders
+2626,5,363.43,2-5 Orders
+1443,5,183.07,2-5 Orders
+2531,7,306.1,6-10 Orders
+817,14,820.9,Above 10 Orders
+2754,7,439.39,6-10 Orders
+1108,6,202.02,6-10 Orders
+755,8,457.67,6-10 Orders
+3605,9,505.33,6-10 Orders
+3626,9,527.35,6-10 Orders
+1229,9,346.01,6-10 Orders
+3243,12,849.57,Above 10 Orders
+2388,7,311.16,6-10 Orders
+1176,11,642.52,Above 10 Orders
+1983,8,472.12,6-10 Orders
+972,7,392.9,6-10 Orders
+43,7,410.07,6-10 Orders
+370,12,863.93,Above 10 Orders
+627,7,363.03,6-10 Orders
+2973,5,262.54,2-5 Orders
+1054,9,438.8,6-10 Orders
+280,9,598.42,6-10 Orders
+3128,11,585.17,Above 10 Orders
+778,10,497.08,6-10 Orders
+1493,9,393.89,6-10 Orders
+1103,12,724.87,Above 10 Orders
+1624,3,289.34,2-5 Orders
+921,5,342.61,2-5 Orders
+3515,13,889.11,Above 10 Orders
+353,16,1355.66,Above 10 Orders
+1598,11,658.05,Above 10 Orders
+2330,8,371.17,6-10 Orders
+2768,7,356.85,6-10 Orders
+1080,5,277.35,2-5 Orders
+2177,9,636.98,6-10 Orders
+977,11,947.15,Above 10 Orders
+790,9,487.52,6-10 Orders
+2852,8,536.83,6-10 Orders
+3324,7,330.69,6-10 Orders
+2102,5,226.48,2-5 Orders
+1360,7,462.44,6-10 Orders
+3773,11,839.43,Above 10 Orders
+893,7,402.62,6-10 Orders
+1934,4,206.48,2-5 Orders
+1910,12,511.8,Above 10 Orders
+2703,5,334.15,2-5 Orders
+1643,13,837.5,Above 10 Orders
+3642,8,303.84,6-10 Orders
+1999,9,441.39,6-10 Orders
+2246,9,329.62,6-10 Orders
+3996,8,497.0,6-10 Orders
+2143,12,831.93,Above 10 Orders
+701,7,360.28,6-10 Orders
+3593,12,517.48,Above 10 Orders
+2936,6,343.73,6-10 Orders
+290,13,656.94,Above 10 Orders
+155,11,639.05,Above 10 Orders
+1052,6,508.05,6-10 Orders
+3986,9,604.44,6-10 Orders
+1630,10,580.12,6-10 Orders
+231,7,344.71,6-10 Orders
+1518,11,608.46,Above 10 Orders
+2375,8,459.45,6-10 Orders
+1511,17,899.01,Above 10 Orders
+2099,12,843.1,Above 10 Orders
+1503,9,499.63,6-10 Orders
+3625,11,583.45,Above 10 Orders
+1104,9,415.27,6-10 Orders
+3260,13,682.14,Above 10 Orders
+3697,5,312.41,2-5 Orders
+742,14,862.02,Above 10 Orders
+3201,12,700.37,Above 10 Orders
+1301,13,768.81,Above 10 Orders
+3514,8,448.4,6-10 Orders
+1268,10,662.5,6-10 Orders
+789,9,327.18,6-10 Orders
+3097,10,425.88,6-10 Orders
+987,6,548.74,6-10 Orders
+3942,11,890.31,Above 10 Orders
+2942,8,673.57,6-10 Orders
+1766,8,342.58,6-10 Orders
+2238,7,233.75,6-10 Orders
+2151,7,699.33,6-10 Orders
+40,10,683.62,6-10 Orders
+3958,11,575.34,Above 10 Orders
+1042,5,269.31,2-5 Orders
+457,10,597.96,6-10 Orders
+117,6,486.15,6-10 Orders
+3045,7,430.15,6-10 Orders
+962,13,916.86,Above 10 Orders
+2655,2,77.47,2-5 Orders
+1741,9,432.02,6-10 Orders
+2483,9,533.58,6-10 Orders
+855,7,651.41,6-10 Orders
+2816,10,545.34,6-10 Orders
+1208,13,739.47,Above 10 Orders
+1903,10,654.17,6-10 Orders
+1141,6,355.8,6-10 Orders
+1738,7,458.84,6-10 Orders
+2919,4,236.91,2-5 Orders
+442,13,963.29,Above 10 Orders
+2693,6,419.33,6-10 Orders
+2475,6,242.5,6-10 Orders
+2989,5,377.66,2-5 Orders
+1743,9,687.9,6-10 Orders
+780,13,945.15,Above 10 Orders
+2720,11,468.29,Above 10 Orders
+1833,8,391.61,6-10 Orders
+2978,9,404.25,6-10 Orders
+1613,5,327.81,2-5 Orders
+2236,6,292.59,6-10 Orders
+2343,14,810.88,Above 10 Orders
+1029,9,510.19,6-10 Orders
+3565,12,597.59,Above 10 Orders
+3938,11,593.01,Above 10 Orders
+1119,11,645.55,Above 10 Orders
+3180,8,643.39,6-10 Orders
+3509,14,841.97,Above 10 Orders
+663,11,509.98,Above 10 Orders
+1491,7,401.31,6-10 Orders
+3905,5,224.57,2-5 Orders
+2873,5,399.67,2-5 Orders
+1357,10,574.58,6-10 Orders
+2700,10,441.4,6-10 Orders
+861,7,650.99,6-10 Orders
+3586,5,208.51,2-5 Orders
+1881,13,586.45,Above 10 Orders
+100,11,777.23,Above 10 Orders
+2798,7,429.51,6-10 Orders
+3387,9,369.32,6-10 Orders
+867,14,596.87,Above 10 Orders
+1155,7,384.06,6-10 Orders
+888,10,564.06,6-10 Orders
+3470,11,519.41,Above 10 Orders
+753,8,588.31,6-10 Orders
+632,12,726.14,Above 10 Orders
+3569,6,476.18,6-10 Orders
+3852,8,308.88,6-10 Orders
+1563,5,504.83,2-5 Orders
+480,8,374.15,6-10 Orders
+1426,11,451.35,Above 10 Orders
+2188,7,473.52,6-10 Orders
+3091,7,395.17,6-10 Orders
+3617,10,632.85,6-10 Orders
+628,7,309.96,6-10 Orders
+811,7,489.03,6-10 Orders
+1486,10,698.34,6-10 Orders
+2788,8,498.94,6-10 Orders
+2587,5,238.44,2-5 Orders
+681,5,223.7,2-5 Orders
+2522,9,527.71,6-10 Orders
+3722,17,1129.55,Above 10 Orders
+1890,9,612.92,6-10 Orders
+2893,8,447.45,6-10 Orders
+3337,11,1030.88,Above 10 Orders
+1048,5,205.09,2-5 Orders
+3346,9,395.82,6-10 Orders
+2656,10,565.0,6-10 Orders
+2333,7,278.53,6-10 Orders
+964,8,655.41,6-10 Orders
+3238,8,530.38,6-10 Orders
+1674,14,678.11,Above 10 Orders
+112,12,434.24,Above 10 Orders
+64,17,1397.25,Above 10 Orders
+1319,9,806.3,6-10 Orders
+3519,12,774.52,Above 10 Orders
+2679,8,429.99,6-10 Orders
+3368,7,388.64,6-10 Orders
+763,6,267.41,6-10 Orders
+3944,13,1101.2,Above 10 Orders
+2866,9,488.34,6-10 Orders
+1285,5,261.68,2-5 Orders
+2995,13,663.68,Above 10 Orders
+1921,7,232.57,6-10 Orders
+1714,9,586.42,6-10 Orders
+3088,11,632.21,Above 10 Orders
+3541,13,730.85,Above 10 Orders
+2043,5,401.59,2-5 Orders
+368,9,522.99,6-10 Orders
+2701,11,608.15,Above 10 Orders
+1825,12,665.05,Above 10 Orders
+3312,11,555.23,Above 10 Orders
+3781,9,505.0,6-10 Orders
+1696,11,616.76,Above 10 Orders
+1290,7,313.46,6-10 Orders
+2320,9,683.03,6-10 Orders
+3892,11,685.01,Above 10 Orders
+2887,11,723.33,Above 10 Orders
+2997,8,378.24,6-10 Orders
+1841,16,975.21,Above 10 Orders
+3305,12,712.08,Above 10 Orders
+391,8,645.04,6-10 Orders
+1134,6,292.64,6-10 Orders
+582,10,509.68,6-10 Orders
+2341,8,561.24,6-10 Orders
+2597,6,216.68,6-10 Orders
+2760,10,765.79,6-10 Orders
+3010,14,830.89,Above 10 Orders
+3721,3,130.78,2-5 Orders
+254,17,858.3,Above 10 Orders
+2974,6,174.9,6-10 Orders
+1585,8,476.3,6-10 Orders
+105,9,852.92,6-10 Orders
+3686,9,555.49,6-10 Orders
+944,9,364.36,6-10 Orders
+689,13,805.57,Above 10 Orders
+3878,11,590.22,Above 10 Orders
+1307,5,388.48,2-5 Orders
+1077,6,519.51,6-10 Orders
+3213,14,816.26,Above 10 Orders
+193,13,855.78,Above 10 Orders
+629,9,815.77,6-10 Orders
+309,11,627.09,Above 10 Orders
+2470,9,447.93,6-10 Orders
+1828,5,254.71,2-5 Orders
+2207,5,216.26,2-5 Orders
+3888,11,638.52,Above 10 Orders
+2413,7,470.76,6-10 Orders
+1861,14,991.82,Above 10 Orders
+1165,12,852.37,Above 10 Orders
+3821,8,462.96,6-10 Orders
+2326,10,565.1,6-10 Orders
+3947,13,870.77,Above 10 Orders
+2116,5,331.75,2-5 Orders
+3804,11,974.36,Above 10 Orders
+3426,8,396.24,6-10 Orders
+2068,6,430.3,6-10 Orders
+2698,8,526.2,6-10 Orders
+645,11,553.72,Above 10 Orders
+2319,8,300.89,6-10 Orders
+1469,10,753.88,6-10 Orders
+2790,7,350.03,6-10 Orders
+617,11,493.74,Above 10 Orders
+941,6,346.46,6-10 Orders
+49,10,557.56,6-10 Orders
+3800,8,337.11,6-10 Orders
+181,13,823.24,Above 10 Orders
+1685,14,627.75,Above 10 Orders
+3166,15,897.49,Above 10 Orders
+2896,13,996.51,Above 10 Orders
+2732,8,292.07,6-10 Orders
+3220,12,522.93,Above 10 Orders
+3543,2,69.83,2-5 Orders
+2674,9,686.5,6-10 Orders
+2209,12,1178.19,Above 10 Orders
+2210,8,453.83,6-10 Orders
+1975,8,673.58,6-10 Orders
+151,9,365.99,6-10 Orders
+1773,6,319.78,6-10 Orders
+3925,10,619.58,6-10 Orders
+3353,9,386.81,6-10 Orders
+1971,6,226.95,6-10 Orders
+3759,8,269.11,6-10 Orders
+302,11,605.27,Above 10 Orders
+1608,10,704.69,6-10 Orders
+2555,8,350.71,6-10 Orders
+506,9,555.44,6-10 Orders
+2691,4,225.91,2-5 Orders
+2821,9,419.88,6-10 Orders
+2986,16,1045.79,Above 10 Orders
+3949,10,647.52,6-10 Orders
+3361,4,215.76,2-5 Orders
+3017,11,788.86,Above 10 Orders
+3348,11,715.61,Above 10 Orders
+3354,7,316.9,6-10 Orders
+3388,5,310.26,2-5 Orders
+77,7,242.69,6-10 Orders
+2968,6,340.45,6-10 Orders
+3591,4,167.94,2-5 Orders
+2740,12,478.07,Above 10 Orders
+1557,10,630.54,6-10 Orders
+3864,5,436.78,2-5 Orders
+1682,8,632.51,6-10 Orders
+2194,3,182.2,2-5 Orders
+1180,10,464.35,6-10 Orders
+2668,11,697.84,Above 10 Orders
+2180,10,752.99,6-10 Orders
+3056,12,807.8,Above 10 Orders
+3248,8,448.43,6-10 Orders
+465,4,176.48,2-5 Orders
+3184,9,397.38,6-10 Orders
+1584,14,1019.71,Above 10 Orders
+3496,10,755.17,6-10 Orders
+3148,8,742.38,6-10 Orders
+1298,5,381.94,2-5 Orders
+1901,17,1332.87,Above 10 Orders
+2476,11,632.24,Above 10 Orders
+1640,7,305.19,6-10 Orders
+1700,7,436.54,6-10 Orders
+837,3,116.71,2-5 Orders
+207,11,852.71,Above 10 Orders
+1312,6,456.24,6-10 Orders
+1107,9,722.73,6-10 Orders
+1318,12,745.58,Above 10 Orders
+2575,11,549.38,Above 10 Orders
+2666,8,547.15,6-10 Orders
+300,6,465.19,6-10 Orders
+1174,9,541.5,6-10 Orders
+3293,12,808.12,Above 10 Orders
+121,12,920.45,Above 10 Orders
+2616,8,363.04,6-10 Orders
+428,10,608.01,6-10 Orders
+1920,8,483.26,6-10 Orders
+407,9,641.02,6-10 Orders
+2204,6,273.95,6-10 Orders
+1179,4,210.22,2-5 Orders
+1977,7,612.8,6-10 Orders
+1122,7,462.91,6-10 Orders
+1948,11,800.31,Above 10 Orders
+2865,6,280.52,6-10 Orders
+1711,11,744.84,Above 10 Orders
+493,5,222.0,2-5 Orders
+3225,10,861.11,6-10 Orders
+3728,13,838.94,Above 10 Orders
+2011,9,740.41,6-10 Orders
+1824,9,322.25,6-10 Orders
+630,12,776.8,Above 10 Orders
+2212,10,519.23,6-10 Orders
+470,6,508.21,6-10 Orders
+2741,12,869.11,Above 10 Orders
+1044,3,221.1,2-5 Orders
+3839,11,640.17,Above 10 Orders
+2329,9,529.32,6-10 Orders
+3016,12,684.05,Above 10 Orders
+313,11,568.57,Above 10 Orders
+3782,14,895.26,Above 10 Orders
+3700,15,942.91,Above 10 Orders
+3304,11,630.05,Above 10 Orders
+3468,10,885.58,6-10 Orders
+1703,11,677.94,Above 10 Orders
+640,3,221.95,2-5 Orders
+634,8,439.9,6-10 Orders
+846,5,330.96,2-5 Orders
+1018,7,260.71,6-10 Orders
+1670,7,513.96,6-10 Orders
+3769,6,345.83,6-10 Orders
+1991,9,478.49,6-10 Orders
+3684,12,658.44,Above 10 Orders
+1973,4,138.14,2-5 Orders
+3443,4,286.73,2-5 Orders
+2142,8,520.3,6-10 Orders
+2731,11,462.27,Above 10 Orders
+3908,11,669.75,Above 10 Orders
+1480,6,282.53,6-10 Orders
+1380,10,716.51,6-10 Orders
+2519,9,487.6,6-10 Orders
+146,9,448.28,6-10 Orders
+3391,8,467.87,6-10 Orders
+3035,15,574.96,Above 10 Orders
+3009,5,158.29,2-5 Orders
+5,5,318.6,2-5 Orders
+3365,9,421.58,6-10 Orders
+1201,11,824.49,Above 10 Orders
+3112,10,592.69,6-10 Orders
+2001,18,1337.47,Above 10 Orders
+1347,13,749.33,Above 10 Orders
+145,4,144.9,2-5 Orders
+3415,7,306.9,6-10 Orders
+1393,9,596.87,6-10 Orders
+2130,11,746.84,Above 10 Orders
+2854,12,550.6,Above 10 Orders
+2725,7,442.82,6-10 Orders
+383,9,298.6,6-10 Orders
+2756,8,501.71,6-10 Orders
+577,13,896.62,Above 10 Orders
+2372,13,811.38,Above 10 Orders
+1113,10,373.9,6-10 Orders
+255,12,707.13,Above 10 Orders
+1160,8,422.76,6-10 Orders
+3412,9,326.9,6-10 Orders
+2781,6,172.65,6-10 Orders
+2127,8,699.71,6-10 Orders
+1309,10,530.67,6-10 Orders
+705,6,454.86,6-10 Orders
+1967,9,776.9,6-10 Orders
+191,9,400.03,6-10 Orders
+3984,6,249.57,6-10 Orders
+724,3,51.55,2-5 Orders
+2101,5,162.56,2-5 Orders
+2998,11,614.87,Above 10 Orders
+2920,7,583.4,6-10 Orders
+920,6,287.63,6-10 Orders
+1072,9,475.87,6-10 Orders
+3328,7,581.43,6-10 Orders
+3611,9,339.39,6-10 Orders
+1456,14,959.68,Above 10 Orders
+2239,11,676.8,Above 10 Orders
+3224,9,546.66,6-10 Orders
+774,7,497.74,6-10 Orders
+3204,7,273.57,6-10 Orders
+1681,14,690.48,Above 10 Orders
+3854,12,682.77,Above 10 Orders
+870,7,442.94,6-10 Orders
+2543,12,515.5,Above 10 Orders
+3139,11,668.94,Above 10 Orders
+2181,13,542.66,Above 10 Orders
+1299,7,306.9,6-10 Orders
+3263,10,505.24,6-10 Orders
+60,8,530.18,6-10 Orders
+1929,15,721.37,Above 10 Orders
+1235,12,925.09,Above 10 Orders
+1844,8,452.88,6-10 Orders
+2253,10,265.66,6-10 Orders
+2779,11,605.77,Above 10 Orders
+2174,4,374.64,2-5 Orders
+963,11,487.03,Above 10 Orders
+2690,13,846.0,Above 10 Orders
+2589,13,960.08,Above 10 Orders
+3937,5,285.28,2-5 Orders
+482,7,525.75,6-10 Orders
+1617,14,778.52,Above 10 Orders
+2145,6,386.6,6-10 Orders
+3780,9,359.59,6-10 Orders
+520,8,593.44,6-10 Orders
+1552,5,220.12,2-5 Orders
+230,9,553.94,6-10 Orders
+3637,12,615.49,Above 10 Orders
+501,11,715.32,Above 10 Orders
+1916,11,818.94,Above 10 Orders
+3481,13,607.72,Above 10 Orders
+1133,9,656.09,6-10 Orders
+2356,15,694.44,Above 10 Orders
+1147,6,246.37,6-10 Orders
+1076,12,821.56,Above 10 Orders
+3039,7,362.78,6-10 Orders
+2842,12,747.23,Above 10 Orders
+2602,7,462.78,6-10 Orders
+1006,7,332.45,6-10 Orders
+1335,5,307.94,2-5 Orders
+3786,7,253.86,6-10 Orders
+3546,7,379.31,6-10 Orders
+2753,11,653.94,Above 10 Orders
+1369,5,332.57,2-5 Orders
+1163,10,460.91,6-10 Orders
+2363,12,572.61,Above 10 Orders
+822,8,666.17,6-10 Orders
+2289,8,494.57,6-10 Orders
+2331,11,875.72,Above 10 Orders
+3723,6,282.78,6-10 Orders
+2706,6,309.49,6-10 Orders
+3254,15,858.12,Above 10 Orders
+183,13,754.0,Above 10 Orders
+699,6,352.87,6-10 Orders
+2338,6,286.28,6-10 Orders
+451,9,376.59,6-10 Orders
+1937,8,372.08,6-10 Orders
+1408,8,342.99,6-10 Orders
+390,11,803.01,Above 10 Orders
+1317,8,373.93,6-10 Orders
+2502,10,724.2,6-10 Orders
+3875,7,470.38,6-10 Orders
+3022,12,681.52,Above 10 Orders
+1169,11,652.0,Above 10 Orders
+312,7,317.04,6-10 Orders
+3689,14,969.02,Above 10 Orders
+592,7,339.59,6-10 Orders
+3241,5,316.67,2-5 Orders
+2314,5,289.08,2-5 Orders
+1116,7,455.28,6-10 Orders
+488,11,697.9,Above 10 Orders
+3506,6,333.62,6-10 Orders
+2449,9,527.99,6-10 Orders
+2992,10,349.14,6-10 Orders
+3336,6,333.8,6-10 Orders
+1008,10,714.27,6-10 Orders
+1680,9,497.1,6-10 Orders
+2529,7,486.56,6-10 Orders
+2485,10,610.68,6-10 Orders
+621,5,404.01,2-5 Orders
+3735,7,434.94,6-10 Orders
+56,8,279.29,6-10 Orders
+3235,8,480.91,6-10 Orders
+1874,8,411.83,6-10 Orders
+835,13,721.95,Above 10 Orders
+947,12,641.8,Above 10 Orders
+2297,12,799.96,Above 10 Orders
+479,5,280.5,2-5 Orders
+2387,8,455.75,6-10 Orders
+2385,10,439.2,6-10 Orders
+2550,11,601.24,Above 10 Orders
+2323,9,562.04,6-10 Orders
+218,6,237.11,6-10 Orders
+2509,12,919.38,Above 10 Orders
+2659,10,743.48,6-10 Orders
+1736,11,836.39,Above 10 Orders
+609,10,547.73,6-10 Orders
+1586,4,173.38,2-5 Orders
+118,5,197.14,2-5 Orders
+1721,10,778.65,6-10 Orders
+2367,3,128.46,2-5 Orders
+347,9,535.02,6-10 Orders
+971,6,195.87,6-10 Orders
+3119,11,549.98,Above 10 Orders
+3011,9,632.78,6-10 Orders
+1732,6,391.38,6-10 Orders
+1149,7,427.22,6-10 Orders
+1011,9,598.76,6-10 Orders
+647,5,159.17,2-5 Orders
+2298,8,473.92,6-10 Orders
+2511,11,392.2,Above 10 Orders
+1739,9,786.81,6-10 Orders
+3252,9,507.89,6-10 Orders
+1417,3,83.25,2-5 Orders
+1129,5,260.98,2-5 Orders
+2358,11,512.77,Above 10 Orders
+3342,7,397.63,6-10 Orders
+2500,12,726.52,Above 10 Orders
+2347,7,371.41,6-10 Orders
+2829,7,400.0,6-10 Orders
+2572,7,558.71,6-10 Orders
+2481,5,218.56,2-5 Orders
+3539,14,738.22,Above 10 Orders
+2283,7,270.17,6-10 Orders
+3547,6,339.82,6-10 Orders
+1919,8,501.52,6-10 Orders
+823,9,630.15,6-10 Orders
+3803,10,417.61,6-10 Orders
+2393,7,391.9,6-10 Orders
+2685,12,757.92,Above 10 Orders
+3521,6,499.97,6-10 Orders
+734,7,388.5,6-10 Orders
+3189,7,251.44,6-10 Orders
+2619,10,523.29,6-10 Orders
+1715,10,770.4,6-10 Orders
+1848,13,717.95,Above 10 Orders
+167,10,733.69,6-10 Orders
+3034,7,516.82,6-10 Orders
+2505,10,1042.97,6-10 Orders
+3772,10,506.2,6-10 Orders
+563,12,503.16,Above 10 Orders
+1891,9,830.62,6-10 Orders
+2713,8,510.22,6-10 Orders
+2606,12,602.12,Above 10 Orders
+1262,8,471.3,6-10 Orders
+1987,2,245.12,2-5 Orders
+3132,14,909.46,Above 10 Orders
+1281,9,573.66,6-10 Orders
+3866,9,540.65,6-10 Orders
+1027,7,523.46,6-10 Orders
+46,9,869.84,6-10 Orders
+997,9,672.68,6-10 Orders
+879,11,660.49,Above 10 Orders
+519,13,767.0,Above 10 Orders
+3003,8,489.62,6-10 Orders
+3007,13,540.73,Above 10 Orders
+3323,3,161.45,2-5 Orders
+1922,9,458.49,6-10 Orders
+448,9,584.48,6-10 Orders
+614,5,343.15,2-5 Orders
+3451,7,417.21,6-10 Orders
+961,13,1107.08,Above 10 Orders
+2441,5,247.15,2-5 Orders
+3174,7,427.34,6-10 Orders
+1895,6,469.8,6-10 Orders
+990,11,606.43,Above 10 Orders
+660,10,558.9,6-10 Orders
+591,7,326.59,6-10 Orders
+684,7,476.4,6-10 Orders
+3747,6,316.24,6-10 Orders
+3457,7,473.48,6-10 Orders
+2161,10,511.17,6-10 Orders
+2303,5,402.58,2-5 Orders
+2590,14,897.25,Above 10 Orders
+2807,10,461.69,6-10 Orders
+2270,11,684.29,Above 10 Orders
+1392,5,362.55,2-5 Orders
+177,7,446.39,6-10 Orders
+3230,6,297.74,6-10 Orders
+2260,7,558.95,6-10 Orders
+3282,4,186.35,2-5 Orders
+2717,12,1206.19,Above 10 Orders
+441,9,514.4,6-10 Orders
+2374,8,505.92,6-10 Orders
+303,10,687.6,6-10 Orders
+2904,10,589.01,6-10 Orders
+710,6,278.61,6-10 Orders
+3394,9,743.85,6-10 Orders
+1447,7,393.42,6-10 Orders
+1914,9,557.91,6-10 Orders
+1877,9,384.16,6-10 Orders
+2542,6,334.36,6-10 Orders
+1579,12,691.9,Above 10 Orders
+1570,13,822.21,Above 10 Orders
+1859,12,737.1,Above 10 Orders
+3108,8,383.98,6-10 Orders
+932,7,505.9,6-10 Orders
+2480,13,792.57,Above 10 Orders
+1015,12,828.59,Above 10 Orders
+2599,12,1161.6,Above 10 Orders
+264,6,315.94,6-10 Orders
+754,7,531.24,6-10 Orders
+2024,11,900.88,Above 10 Orders
+1527,5,448.21,2-5 Orders
+1713,8,330.22,6-10 Orders
+3616,10,638.41,6-10 Orders
+2382,8,361.76,6-10 Orders
+3712,5,274.21,2-5 Orders
+3068,12,721.77,Above 10 Orders
+2709,8,306.73,6-10 Orders
+1057,9,416.36,6-10 Orders
+805,11,609.84,Above 10 Orders
+1596,8,533.67,6-10 Orders
+1933,9,526.85,6-10 Orders
+248,6,436.29,6-10 Orders
+226,5,336.6,2-5 Orders
+1037,7,290.78,6-10 Orders
+2494,9,668.77,6-10 Orders
+1381,6,477.64,6-10 Orders
+602,8,553.33,6-10 Orders
+1492,9,409.64,6-10 Orders
+2885,11,526.47,Above 10 Orders
+1112,13,783.31,Above 10 Orders
+403,8,362.26,6-10 Orders
+1868,5,401.72,2-5 Orders
+1629,8,591.32,6-10 Orders
+3610,11,546.54,Above 10 Orders
+3141,9,498.36,6-10 Orders
+2048,11,695.18,Above 10 Orders
+1500,6,292.9,6-10 Orders
+2293,14,756.09,Above 10 Orders
+1336,7,472.36,6-10 Orders
+1587,7,287.84,6-10 Orders
+1403,9,697.17,6-10 Orders
+1600,5,229.63,2-5 Orders
+310,7,468.16,6-10 Orders
+2695,9,520.3,6-10 Orders
+471,6,336.93,6-10 Orders
+3133,11,663.06,Above 10 Orders
+2726,4,429.41,2-5 Orders
+430,6,390.83,6-10 Orders
+1606,8,576.16,6-10 Orders
+409,7,342.1,6-10 Orders
+148,11,678.15,Above 10 Orders
+1168,6,557.68,6-10 Orders
+266,12,664.01,Above 10 Orders
+496,4,201.74,2-5 Orders
+130,5,160.09,2-5 Orders
+28,5,205.62,2-5 Orders
+1566,9,508.82,6-10 Orders
+3592,10,581.82,6-10 Orders
+2562,6,367.6,6-10 Orders
+1151,7,364.34,6-10 Orders
+1779,13,770.32,Above 10 Orders
+3118,12,530.18,Above 10 Orders
+3893,8,639.05,6-10 Orders
+1223,10,555.88,6-10 Orders
+1178,9,400.18,6-10 Orders
+1240,6,292.06,6-10 Orders
+1416,5,222.98,2-5 Orders
+2571,10,473.95,6-10 Orders
+2743,8,435.68,6-10 Orders
+679,7,630.47,6-10 Orders
+3267,11,388.06,Above 10 Orders
+838,8,513.44,6-10 Orders
+1239,7,539.55,6-10 Orders
+1398,10,751.54,6-10 Orders
+3770,6,392.47,6-10 Orders
+1851,9,480.26,6-10 Orders
+3146,8,440.17,6-10 Orders
+670,11,471.8,Above 10 Orders
+2940,7,550.46,6-10 Orders
+531,8,494.67,6-10 Orders
+2840,9,498.7,6-10 Orders
+2773,7,566.92,6-10 Orders
+3043,8,634.94,6-10 Orders
+3277,8,254.6,6-10 Orders
+1719,9,469.08,6-10 Orders
+2938,7,240.1,6-10 Orders
+3957,5,499.6,2-5 Orders
+3918,18,811.27,Above 10 Orders
+168,8,291.97,6-10 Orders
+3032,10,647.13,6-10 Orders
+1751,6,371.31,6-10 Orders
+2202,16,1279.96,Above 10 Orders
+1181,5,324.76,2-5 Orders
+494,10,643.1,6-10 Orders
+1799,11,412.56,Above 10 Orders
+569,11,978.08,Above 10 Orders
+3205,11,684.4,Above 10 Orders
+1002,9,656.76,6-10 Orders
+955,5,373.49,2-5 Orders
+469,13,670.84,Above 10 Orders
+2464,5,203.55,2-5 Orders
+339,7,614.61,6-10 Orders
+1650,14,858.96,Above 10 Orders
+2983,6,304.99,6-10 Orders
+507,7,517.2,6-10 Orders
+410,6,471.22,6-10 Orders
+1512,8,573.73,6-10 Orders
+1125,9,383.82,6-10 Orders
+3036,10,525.1,6-10 Orders
+3754,9,514.99,6-10 Orders
+945,7,494.73,6-10 Orders
+1355,6,443.4,6-10 Orders
+85,6,294.65,6-10 Orders
+3670,5,303.44,2-5 Orders
+802,8,432.26,6-10 Orders
+895,9,633.81,6-10 Orders
+311,7,447.83,6-10 Orders
+1673,7,378.61,6-10 Orders
+1170,7,353.16,6-10 Orders
+704,8,364.92,6-10 Orders
+749,12,683.43,Above 10 Orders
+2304,8,260.5,6-10 Orders
+2665,10,597.55,6-10 Orders
+2862,7,530.93,6-10 Orders
+1359,5,257.93,2-5 Orders
+1211,11,947.64,Above 10 Orders
+3699,7,400.14,6-10 Orders
+2957,6,371.34,6-10 Orders
+841,5,292.28,2-5 Orders
+1792,14,740.92,Above 10 Orders
+104,5,350.15,2-5 Orders
+2847,5,302.98,2-5 Orders
+3379,6,422.85,6-10 Orders
+3247,7,441.63,6-10 Orders
+317,12,640.31,Above 10 Orders
+1053,11,902.67,Above 10 Orders
+2288,5,421.37,2-5 Orders
+3407,10,529.22,6-10 Orders
+736,8,419.81,6-10 Orders
+2677,5,309.33,2-5 Orders
+2250,8,417.96,6-10 Orders
+2003,5,237.48,2-5 Orders
+3868,8,408.99,6-10 Orders
+2487,4,205.03,2-5 Orders
+1001,9,398.5,6-10 Orders
+2548,8,553.75,6-10 Orders
+2190,6,639.33,6-10 Orders
+203,10,596.48,6-10 Orders
+1411,13,780.66,Above 10 Orders
+848,11,754.28,Above 10 Orders
+2864,8,548.65,6-10 Orders
+2472,10,589.6,6-10 Orders
+3194,8,483.23,6-10 Orders
+868,2,170.97,2-5 Orders
+2914,9,491.04,6-10 Orders
+271,8,420.67,6-10 Orders
+881,8,510.7,6-10 Orders
+3405,7,317.05,6-10 Orders
+3075,7,405.5,6-10 Orders
+2402,6,474.41,6-10 Orders
+3961,4,291.28,2-5 Orders
+892,6,306.33,6-10 Orders
+1897,4,359.02,2-5 Orders
+3373,7,360.05,6-10 Orders
+2568,8,522.45,6-10 Orders
+2637,7,378.6,6-10 Orders
+1864,9,574.71,6-10 Orders
+2699,6,196.22,6-10 Orders
+2598,8,491.7,6-10 Orders
+2469,9,536.8,6-10 Orders
+1831,7,706.01,6-10 Orders
+1479,4,211.16,2-5 Orders
+3884,9,491.55,6-10 Orders
+768,3,183.16,2-5 Orders
+721,13,733.21,Above 10 Orders
+600,7,399.46,6-10 Orders
+1294,5,189.96,2-5 Orders
+1421,3,163.15,2-5 Orders
+3849,8,663.05,6-10 Orders
+3860,8,780.49,6-10 Orders
+1949,7,466.08,6-10 Orders
+3239,6,375.09,6-10 Orders
+3513,4,237.74,2-5 Orders
+3838,5,227.21,2-5 Orders
+2156,7,438.48,6-10 Orders
+202,3,118.21,2-5 Orders
+1215,8,362.08,6-10 Orders
+1043,7,317.93,6-10 Orders
+1207,8,606.43,6-10 Orders
+2574,12,638.52,Above 10 Orders
+3292,8,503.68,6-10 Orders
+3751,3,186.67,2-5 Orders
+3979,2,116.59,2-5 Orders
+1927,6,536.43,6-10 Orders
+537,9,531.38,6-10 Orders
+48,4,171.88,2-5 Orders
+847,8,523.99,6-10 Orders
+1092,5,265.58,2-5 Orders
+1659,10,357.05,6-10 Orders
+166,3,181.63,2-5 Orders
+3268,9,634.27,6-10 Orders
+222,6,395.27,6-10 Orders
+622,9,713.66,6-10 Orders
+1439,3,105.48,2-5 Orders
+801,4,179.17,2-5 Orders
+1535,11,690.29,Above 10 Orders
+2169,6,258.23,6-10 Orders
+1422,8,265.57,6-10 Orders
+2540,10,541.55,6-10 Orders
+158,2,113.56,2-5 Orders
+3806,9,435.13,6-10 Orders
+1038,7,432.13,6-10 Orders
+1726,6,353.33,6-10 Orders
+1601,8,287.9,6-10 Orders
+1414,3,179.94,2-5 Orders
+3177,9,538.92,6-10 Orders
+3206,3,136.29,2-5 Orders
+3161,3,200.97,2-5 Orders
+455,4,351.73,2-5 Orders
+298,10,552.3,6-10 Orders
+1118,6,319.77,6-10 Orders
+2583,1,83.55,One-Time Customer
+1464,6,284.83,6-10 Orders
+913,6,166.74,6-10 Orders
+2404,10,660.19,6-10 Orders
+119,9,454.3,6-10 Orders
+2647,8,472.5,6-10 Orders
+1152,7,418.63,6-10 Orders
+3093,4,118.24,2-5 Orders
+396,6,369.97,6-10 Orders
+1556,2,104.53,2-5 Orders
+2456,8,467.56,6-10 Orders
+2178,8,262.52,6-10 Orders
+51,5,183.43,2-5 Orders
+2932,4,269.38,2-5 Orders
+2205,4,101.23,2-5 Orders
+240,5,200.26,2-5 Orders
+1291,6,243.18,6-10 Orders
+1966,2,91.6,2-5 Orders
+8,6,197.57,6-10 Orders
+2686,5,148.6,2-5 Orders
+3589,6,323.5,6-10 Orders
+512,5,316.37,2-5 Orders
+3064,3,78.59,2-5 Orders
+170,5,277.08,2-5 Orders
+120,5,493.02,2-5 Orders
+3446,9,364.61,6-10 Orders
+78,7,414.39,6-10 Orders
+3290,5,271.07,2-5 Orders
+1263,3,207.49,2-5 Orders
+3087,4,189.57,2-5 Orders
+1056,5,344.11,2-5 Orders
+447,8,558.98,6-10 Orders
+1326,4,139.62,2-5 Orders
+771,7,197.16,6-10 Orders
+2383,5,488.92,2-5 Orders
+2353,3,67.23,2-5 Orders
+2037,3,183.98,2-5 Orders
+2554,6,215.42,6-10 Orders
+2850,6,287.21,6-10 Orders
+1270,7,357.33,6-10 Orders
+3285,1,23.97,One-Time Customer
+101,3,202.44,2-5 Orders
+2775,6,129.29,6-10 Orders
+590,6,304.84,6-10 Orders
+1540,4,184.22,2-5 Orders
+3276,5,363.33,2-5 Orders
+2208,9,480.21,6-10 Orders
+1565,2,78.7,2-5 Orders
+3144,6,290.87,6-10 Orders
+3195,2,96.1,2-5 Orders
+1760,2,141.71,2-5 Orders
